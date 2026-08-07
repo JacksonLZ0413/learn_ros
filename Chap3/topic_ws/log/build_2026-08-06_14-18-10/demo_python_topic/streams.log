@@ -1,0 +1,34 @@
+[4.395s] Invoking command in '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/src/demo_python_topic': PYTHONPATH=/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_topic build --build-base /home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/build install --record /home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/install.log --install-scripts $base/lib/demo_python_topic --single-version-externally-managed install_data
+[5.876s] running egg_info
+[5.888s] creating ../../build/demo_python_topic/demo_python_topic.egg-info
+[5.888s] writing ../../build/demo_python_topic/demo_python_topic.egg-info/PKG-INFO
+[5.889s] writing dependency_links to ../../build/demo_python_topic/demo_python_topic.egg-info/dependency_links.txt
+[5.889s] writing entry points to ../../build/demo_python_topic/demo_python_topic.egg-info/entry_points.txt
+[5.902s] writing requirements to ../../build/demo_python_topic/demo_python_topic.egg-info/requires.txt
+[5.903s] writing top-level names to ../../build/demo_python_topic/demo_python_topic.egg-info/top_level.txt
+[5.904s] writing manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'
+[5.904s] reading manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'
+[5.904s] adding license file 'LICENSE'
+[5.905s] writing manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'
+[5.906s] running build
+[5.916s] running build_py
+[5.922s] creating /home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/build
+[5.922s] creating /home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/build/lib
+[5.923s] creating /home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic
+[5.923s] copying demo_python_topic/__init__.py -> /home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic
+[5.923s] running install
+[5.924s] running install_lib
+[5.924s] creating /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic
+[5.927s] copying /home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic/__init__.py -> /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic
+[5.927s] byte-compiling /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/__init__.py to __init__.cpython-310.pyc
+[5.928s] running install_data
+[5.930s] creating /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/share/ament_index
+[5.931s] creating /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/share/ament_index/resource_index
+[5.931s] creating /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/share/ament_index/resource_index/packages
+[5.935s] copying resource/demo_python_topic -> /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/share/ament_index/resource_index/packages
+[5.935s] copying package.xml -> /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/share/demo_python_topic
+[5.937s] running install_egg_info
+[5.950s] Copying ../../build/demo_python_topic/demo_python_topic.egg-info to /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic-0.0.0-py3.10.egg-info
+[5.956s] running install_scripts
+[6.090s] writing list of installed files to '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/install.log'
+[6.269s] Invoked command in '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/src/demo_python_topic' returned '0': PYTHONPATH=/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_topic build --build-base /home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/build install --record /home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/install.log --install-scripts $base/lib/demo_python_topic --single-version-externally-managed install_data
