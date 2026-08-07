@@ -1,7 +1,9 @@
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/novel_pub_node.py
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/__init__.py
+/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/novel_sub_node.py
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/__pycache__/novel_pub_node.cpython-310.pyc
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/__pycache__/__init__.cpython-310.pyc
+/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/__pycache__/novel_sub_node.cpython-310.pyc
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/share/ament_index/resource_index/packages/demo_python_topic
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/share/demo_python_topic/package.xml
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic-0.0.0-py3.10.egg-info/top_level.txt
@@ -12,3 +14,4 @@
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic-0.0.0-py3.10.egg-info/entry_points.txt
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic-0.0.0-py3.10.egg-info/requires.txt
 /home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/demo_python_topic/novel_pub_node
+/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/demo_python_topic/novel_sub_node

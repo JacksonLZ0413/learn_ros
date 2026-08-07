@@ -26,7 +26,7 @@ class NovelPubNode(Node):
     def __init__(self, node_name):
         super().__init__(node_name)
         self.get_logger().info(f'{node_name},启动！')
-        self.novels_quene_ = Queue()
+        self.novels_queue_ = Queue()
         self.novel_publisher_ = self.create_publisher(String, 'novel_topic', 10)
         #self.create_publisher(消息接口，话题名称，服务质量：数字大小为队列大小)
         self.create_timer(5.0, self.timer_callback)
