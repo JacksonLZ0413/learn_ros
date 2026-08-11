@@ -51,5 +51,3 @@ def main():
     #node.speak_thread()
     rclpy.spin(node)
     rclpy.shutdown(node)
-
-

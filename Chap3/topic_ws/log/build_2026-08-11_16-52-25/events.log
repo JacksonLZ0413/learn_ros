@@ -1,0 +1,599 @@
+[0.000000] (-) TimerEvent: {}
+[0.003125] (demo_cpp_topic) JobQueued: {'identifier': 'demo_cpp_topic', 'dependencies': OrderedDict()}
+[0.003263] (demo_python_topic) JobQueued: {'identifier': 'demo_python_topic', 'dependencies': OrderedDict()}
+[0.003361] (demo_cpp_topic) JobStarted: {'identifier': 'demo_cpp_topic'}
+[0.075066] (demo_python_topic) JobStarted: {'identifier': 'demo_python_topic'}
+[0.100185] (-) TimerEvent: {}
+[0.145272] (demo_cpp_topic) JobProgress: {'identifier': 'demo_cpp_topic', 'progress': 'cmake'}
+[0.165151] (demo_cpp_topic) JobProgress: {'identifier': 'demo_cpp_topic', 'progress': 'build'}
+[0.168548] (demo_cpp_topic) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_cpp_topic', '--', '-j3', '-l3'], 'cwd': '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_cpp_topic', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'funanlu'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/funanlu/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/254/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/funanlu'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.131.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/254/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/254/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/254/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1295'), ('BUNDLED_DEBUGPY_PATH', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'funanlu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'funanlu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/978,unix/funanlu-VirtualBox:/tmp/.ICE-unix/978'), ('GTK_EXE_PREFIX', '/snap/code/254/usr'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6e309ec4_1afc_4339_919b_509007df3a60'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/254/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-63a597c3ab985100.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/funanlu/.config/Code/User/workspaceStorage/4d30dbe3106867efccd059d67ac1d070/ms-python.python/pythonrc.py'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/funanlu/snap/code/254/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.HC4LT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-d8fd2756f8.sock'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/funanlu/snap/code/254/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic:/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_cpp_topic:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_cpp_topic'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', '5ca2cdb34c9fb7a46c506df0bcd76b5b'), ('XDG_DATA_DIRS', '/home/funanlu/snap/code/254/.local/share:/home/funanlu/snap/code/254:/snap/code/254/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_cpp_topic:/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic:/opt/ros/humble')]), 'shell': False}
+[0.202149] (-) TimerEvent: {}
+[0.305171] (-) TimerEvent: {}
+[0.406710] (-) TimerEvent: {}
+[0.507583] (-) TimerEvent: {}
+[0.612685] (-) TimerEvent: {}
+[0.717970] (-) TimerEvent: {}
+[0.818960] (-) TimerEvent: {}
+[0.923065] (-) TimerEvent: {}
+[0.926667] (demo_cpp_topic) StdoutLine: {'line': b'[ 50%] Built target turtle_cricle\n'}
+[1.023941] (-) TimerEvent: {}
+[1.033950] (demo_cpp_topic) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target turtle_control\x1b[0m\n'}
+[1.124949] (-) TimerEvent: {}
+[1.223246] (demo_cpp_topic) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o\x1b[0m\n'}
+[1.225822] (-) TimerEvent: {}
+[1.333065] (-) TimerEvent: {}
+[1.434667] (-) TimerEvent: {}
+[1.536579] (-) TimerEvent: {}
+[1.638119] (-) TimerEvent: {}
+[1.740022] (-) TimerEvent: {}
+[1.847571] (-) TimerEvent: {}
+[1.949662] (-) TimerEvent: {}
+[2.055098] (-) TimerEvent: {}
+[2.157835] (-) TimerEvent: {}
+[2.293183] (-) TimerEvent: {}
+[2.395033] (-) TimerEvent: {}
+[2.499137] (-) TimerEvent: {}
+[2.599828] (-) TimerEvent: {}
+[2.700511] (-) TimerEvent: {}
+[2.806281] (-) TimerEvent: {}
+[2.912791] (-) TimerEvent: {}
+[3.015088] (-) TimerEvent: {}
+[3.115719] (-) TimerEvent: {}
+[3.217670] (-) TimerEvent: {}
+[3.326216] (-) TimerEvent: {}
+[3.439269] (-) TimerEvent: {}
+[3.542051] (-) TimerEvent: {}
+[3.643044] (-) TimerEvent: {}
+[3.744301] (-) TimerEvent: {}
+[3.847051] (-) TimerEvent: {}
+[3.951089] (-) TimerEvent: {}
+[4.053308] (-) TimerEvent: {}
+[4.155441] (-) TimerEvent: {}
+[4.257605] (-) TimerEvent: {}
+[4.360033] (-) TimerEvent: {}
+[4.460632] (-) TimerEvent: {}
+[4.563301] (-) TimerEvent: {}
+[4.667679] (-) TimerEvent: {}
+[4.768991] (-) TimerEvent: {}
+[4.870750] (-) TimerEvent: {}
+[4.977064] (-) TimerEvent: {}
+[5.079884] (-) TimerEvent: {}
+[5.180872] (-) TimerEvent: {}
+[5.287359] (-) TimerEvent: {}
+[5.389145] (-) TimerEvent: {}
+[5.494134] (-) TimerEvent: {}
+[5.595093] (-) TimerEvent: {}
+[5.695683] (-) TimerEvent: {}
+[5.804081] (-) TimerEvent: {}
+[5.904700] (-) TimerEvent: {}
+[6.010379] (-) TimerEvent: {}
+[6.112259] (-) TimerEvent: {}
+[6.214075] (-) TimerEvent: {}
+[6.318418] (-) TimerEvent: {}
+[6.420655] (-) TimerEvent: {}
+[6.521587] (-) TimerEvent: {}
+[6.632137] (-) TimerEvent: {}
+[6.638311] (demo_python_topic) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/demo_python_topic', 'build', '--build-base', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/build', 'install', '--record', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/install.log', '--install-scripts', '$base/lib/demo_python_topic', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/src/demo_python_topic', 'env': {'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:zh', 'USER': 'funanlu', 'FONTCONFIG_PATH': '/etc/fonts', 'GIO_MODULE_DIR': '/home/funanlu/snap/code/common/.cache/gio-modules', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/snap/code/254/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'GTK_EXE_PREFIX_VSCODE_SNAP_ORIG': '', 'GDK_BACKEND_VSCODE_SNAP_ORIG': '', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/funanlu', 'CHROME_DESKTOP': 'code.desktop', 'LOCPATH_VSCODE_SNAP_ORIG': '', 'TERM_PROGRAM_VERSION': '1.131.0', 'DESKTOP_SESSION': 'ubuntu', 'GTK_PATH': '/snap/code/254/usr/lib/x86_64-linux-gnu/gtk-3.0', 'XDG_DATA_HOME_VSCODE_SNAP_ORIG': '', 'GTK_IM_MODULE_FILE': '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_MAIN': '/snap/code/254/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/snap/code/254/usr/share/code/code', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '1295', 'BUNDLED_DEBUGPY_PATH': '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'funanlu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_SESSION_CLASS': 'user', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'funanlu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/978,unix/funanlu-VirtualBox:/tmp/.ICE-unix/978', 'GTK_EXE_PREFIX': '/snap/code/254/usr', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/6e309ec4_1afc_4339_919b_509007df3a60', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LOCPATH': '/snap/code/254/usr/lib/locale', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-63a597c3ab985100.txt', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/funanlu/.config/Code/User/workspaceStorage/4d30dbe3106867efccd059d67ac1d070/ms-python.python/pythonrc.py', 'GIO_MODULE_DIR_VSCODE_SNAP_ORIG': '', 'XDG_DATA_HOME': '/home/funanlu/snap/code/254/.local/share', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.HC4LT3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-d8fd2756f8.sock', 'GNOME_TERMINAL_SERVICE': ':1.103', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/funanlu/snap/code/254/.local/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic:/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_cpp_topic:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GTK_PATH_VSCODE_SNAP_ORIG': '', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': '5ca2cdb34c9fb7a46c506df0bcd76b5b', 'XDG_DATA_DIRS': '/home/funanlu/snap/code/254/.local/share:/home/funanlu/snap/code/254:/snap/code/254/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_python_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_cpp_topic'}, 'shell': False}
+[6.733671] (-) TimerEvent: {}
+[6.834640] (-) TimerEvent: {}
+[6.935179] (-) TimerEvent: {}
+[7.035704] (-) TimerEvent: {}
+[7.136767] (-) TimerEvent: {}
+[7.239007] (-) TimerEvent: {}
+[7.339624] (-) TimerEvent: {}
+[7.440119] (-) TimerEvent: {}
+[7.546563] (-) TimerEvent: {}
+[7.648900] (-) TimerEvent: {}
+[7.752380] (-) TimerEvent: {}
+[7.876670] (-) TimerEvent: {}
+[7.984072] (-) TimerEvent: {}
+[8.089344] (-) TimerEvent: {}
+[8.190877] (-) TimerEvent: {}
+[8.292022] (-) TimerEvent: {}
+[8.399443] (-) TimerEvent: {}
+[8.502991] (-) TimerEvent: {}
+[8.606477] (-) TimerEvent: {}
+[8.709231] (-) TimerEvent: {}
+[8.812044] (-) TimerEvent: {}
+[8.913919] (-) TimerEvent: {}
+[9.019059] (-) TimerEvent: {}
+[9.032241] (demo_python_topic) StdoutLine: {'line': b'running egg_info\n'}
+[9.039094] (demo_python_topic) StdoutLine: {'line': b'writing ../../build/demo_python_topic/demo_python_topic.egg-info/PKG-INFO\n'}
+[9.040648] (demo_python_topic) StdoutLine: {'line': b'writing dependency_links to ../../build/demo_python_topic/demo_python_topic.egg-info/dependency_links.txt\n'}
+[9.043787] (demo_python_topic) StdoutLine: {'line': b'writing entry points to ../../build/demo_python_topic/demo_python_topic.egg-info/entry_points.txt\n'}
+[9.045740] (demo_python_topic) StdoutLine: {'line': b'writing requirements to ../../build/demo_python_topic/demo_python_topic.egg-info/requires.txt\n'}
+[9.047646] (demo_python_topic) StdoutLine: {'line': b'writing top-level names to ../../build/demo_python_topic/demo_python_topic.egg-info/top_level.txt\n'}
+[9.063124] (demo_python_topic) StdoutLine: {'line': b"reading manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'\n"}
+[9.063420] (demo_python_topic) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[9.065580] (demo_python_topic) StdoutLine: {'line': b"writing manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'\n"}
+[9.090334] (demo_python_topic) StdoutLine: {'line': b'running build\n'}
+[9.090793] (demo_python_topic) StdoutLine: {'line': b'running build_py\n'}
+[9.091025] (demo_python_topic) StdoutLine: {'line': b'running install\n'}
+[9.091194] (demo_python_topic) StdoutLine: {'line': b'running install_lib\n'}
+[9.092634] (demo_python_topic) StdoutLine: {'line': b'running install_data\n'}
+[9.092843] (demo_python_topic) StdoutLine: {'line': b'running install_egg_info\n'}
+[9.093031] (demo_python_topic) StdoutLine: {'line': b"removing '/home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[9.095900] (demo_python_topic) StdoutLine: {'line': b'Copying ../../build/demo_python_topic/demo_python_topic.egg-info to /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic-0.0.0-py3.10.egg-info\n'}
+[9.128510] (-) TimerEvent: {}
+[9.135567] (demo_python_topic) StdoutLine: {'line': b'running install_scripts\n'}
+[9.229075] (-) TimerEvent: {}
+[9.339066] (-) TimerEvent: {}
+[9.366048] (demo_python_topic) StdoutLine: {'line': b'Installing novel_pub_node script to /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/demo_python_topic\n'}
+[9.366501] (demo_python_topic) StdoutLine: {'line': b'Installing novel_sub_node script to /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/demo_python_topic\n'}
+[9.366805] (demo_python_topic) StdoutLine: {'line': b"writing list of installed files to '/home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/build/demo_python_topic/install.log'\n"}
+[9.442118] (-) TimerEvent: {}
+[9.543750] (demo_python_topic) CommandEnded: {'returncode': 0}
+[9.546516] (-) TimerEvent: {}
+[9.650768] (-) TimerEvent: {}
+[9.662004] (demo_python_topic) JobEnded: {'identifier': 'demo_python_topic', 'rc': 0}
+[9.751026] (-) TimerEvent: {}
+[9.854051] (-) TimerEvent: {}
+[9.954725] (-) TimerEvent: {}
+[10.057078] (-) TimerEvent: {}
+[10.158254] (-) TimerEvent: {}
+[10.260147] (-) TimerEvent: {}
+[10.363181] (-) TimerEvent: {}
+[10.464227] (-) TimerEvent: {}
+[10.566838] (-) TimerEvent: {}
+[10.669136] (-) TimerEvent: {}
+[10.770219] (-) TimerEvent: {}
+[10.875190] (-) TimerEvent: {}
+[10.976050] (-) TimerEvent: {}
+[11.078949] (-) TimerEvent: {}
+[11.181900] (-) TimerEvent: {}
+[11.287068] (-) TimerEvent: {}
+[11.391564] (-) TimerEvent: {}
+[11.492399] (-) TimerEvent: {}
+[11.593432] (-) TimerEvent: {}
+[11.696175] (-) TimerEvent: {}
+[11.796806] (-) TimerEvent: {}
+[11.903052] (-) TimerEvent: {}
+[12.003607] (-) TimerEvent: {}
+[12.105202] (-) TimerEvent: {}
+[12.210491] (-) TimerEvent: {}
+[12.326295] (-) TimerEvent: {}
+[12.427052] (-) TimerEvent: {}
+[12.528686] (-) TimerEvent: {}
+[12.632914] (-) TimerEvent: {}
+[12.733507] (-) TimerEvent: {}
+[12.839956] (-) TimerEvent: {}
+[12.940986] (-) TimerEvent: {}
+[13.042383] (-) TimerEvent: {}
+[13.144388] (-) TimerEvent: {}
+[13.245416] (-) TimerEvent: {}
+[13.350018] (-) TimerEvent: {}
+[13.453837] (-) TimerEvent: {}
+[13.563316] (-) TimerEvent: {}
+[13.664148] (-) TimerEvent: {}
+[13.766529] (-) TimerEvent: {}
+[13.871310] (-) TimerEvent: {}
+[13.975691] (-) TimerEvent: {}
+[14.080302] (-) TimerEvent: {}
+[14.184624] (-) TimerEvent: {}
+[14.287466] (-) TimerEvent: {}
+[14.393049] (-) TimerEvent: {}
+[14.495545] (-) TimerEvent: {}
+[14.598606] (-) TimerEvent: {}
+[14.701689] (-) TimerEvent: {}
+[14.802432] (-) TimerEvent: {}
+[14.909950] (-) TimerEvent: {}
+[15.011353] (-) TimerEvent: {}
+[15.114106] (-) TimerEvent: {}
+[15.218250] (-) TimerEvent: {}
+[15.319113] (-) TimerEvent: {}
+[15.423063] (-) TimerEvent: {}
+[15.531121] (-) TimerEvent: {}
+[15.632030] (-) TimerEvent: {}
+[15.735570] (-) TimerEvent: {}
+[15.844045] (-) TimerEvent: {}
+[15.944962] (-) TimerEvent: {}
+[16.050019] (-) TimerEvent: {}
+[16.152551] (-) TimerEvent: {}
+[16.257122] (-) TimerEvent: {}
+[16.365043] (-) TimerEvent: {}
+[16.465697] (-) TimerEvent: {}
+[16.568853] (-) TimerEvent: {}
+[16.674012] (-) TimerEvent: {}
+[16.778276] (-) TimerEvent: {}
+[16.880452] (-) TimerEvent: {}
+[16.983406] (-) TimerEvent: {}
+[17.084623] (-) TimerEvent: {}
+[17.187414] (-) TimerEvent: {}
+[17.295517] (-) TimerEvent: {}
+[17.396697] (-) TimerEvent: {}
+[17.503377] (-) TimerEvent: {}
+[17.603998] (-) TimerEvent: {}
+[17.711048] (-) TimerEvent: {}
+[17.813909] (-) TimerEvent: {}
+[17.917383] (-) TimerEvent: {}
+[18.026625] (-) TimerEvent: {}
+[18.127301] (-) TimerEvent: {}
+[18.231977] (-) TimerEvent: {}
+[18.336281] (-) TimerEvent: {}
+[18.439084] (-) TimerEvent: {}
+[18.543604] (-) TimerEvent: {}
+[18.649379] (-) TimerEvent: {}
+[18.753041] (-) TimerEvent: {}
+[18.856205] (-) TimerEvent: {}
+[18.959231] (-) TimerEvent: {}
+[19.064725] (-) TimerEvent: {}
+[19.176073] (-) TimerEvent: {}
+[19.276637] (-) TimerEvent: {}
+[19.377717] (-) TimerEvent: {}
+[19.481171] (-) TimerEvent: {}
+[19.585197] (-) TimerEvent: {}
+[19.689475] (-) TimerEvent: {}
+[19.794066] (-) TimerEvent: {}
+[19.896474] (-) TimerEvent: {}
+[19.999755] (-) TimerEvent: {}
+[20.102702] (-) TimerEvent: {}
+[20.208184] (-) TimerEvent: {}
+[20.310632] (-) TimerEvent: {}
+[20.412199] (-) TimerEvent: {}
+[20.515661] (-) TimerEvent: {}
+[20.617756] (-) TimerEvent: {}
+[20.723061] (-) TimerEvent: {}
+[20.823943] (-) TimerEvent: {}
+[20.926115] (-) TimerEvent: {}
+[21.030070] (-) TimerEvent: {}
+[21.134136] (-) TimerEvent: {}
+[21.234770] (-) TimerEvent: {}
+[21.335711] (-) TimerEvent: {}
+[21.438069] (-) TimerEvent: {}
+[21.541081] (-) TimerEvent: {}
+[21.641739] (-) TimerEvent: {}
+[21.756413] (-) TimerEvent: {}
+[21.857154] (-) TimerEvent: {}
+[21.972468] (-) TimerEvent: {}
+[22.076435] (-) TimerEvent: {}
+[22.177131] (-) TimerEvent: {}
+[22.280063] (-) TimerEvent: {}
+[22.380656] (-) TimerEvent: {}
+[22.486405] (-) TimerEvent: {}
+[22.587044] (-) TimerEvent: {}
+[22.691135] (-) TimerEvent: {}
+[22.797081] (-) TimerEvent: {}
+[22.907105] (-) TimerEvent: {}
+[23.009991] (-) TimerEvent: {}
+[23.112265] (-) TimerEvent: {}
+[23.219926] (-) TimerEvent: {}
+[23.321096] (-) TimerEvent: {}
+[23.424067] (-) TimerEvent: {}
+[23.526972] (-) TimerEvent: {}
+[23.628348] (-) TimerEvent: {}
+[23.728971] (-) TimerEvent: {}
+[23.830482] (-) TimerEvent: {}
+[23.933336] (-) TimerEvent: {}
+[24.036055] (-) TimerEvent: {}
+[24.136588] (-) TimerEvent: {}
+[24.237343] (-) TimerEvent: {}
+[24.338754] (-) TimerEvent: {}
+[24.440013] (-) TimerEvent: {}
+[24.542613] (-) TimerEvent: {}
+[24.647243] (-) TimerEvent: {}
+[24.750462] (-) TimerEvent: {}
+[24.850979] (-) TimerEvent: {}
+[24.958202] (-) TimerEvent: {}
+[25.059078] (-) TimerEvent: {}
+[25.162163] (-) TimerEvent: {}
+[25.262737] (-) TimerEvent: {}
+[25.367351] (-) TimerEvent: {}
+[25.472049] (-) TimerEvent: {}
+[25.572780] (-) TimerEvent: {}
+[25.673967] (-) TimerEvent: {}
+[25.777572] (-) TimerEvent: {}
+[25.879656] (-) TimerEvent: {}
+[25.985398] (-) TimerEvent: {}
+[26.085867] (-) TimerEvent: {}
+[26.186508] (-) TimerEvent: {}
+[26.287330] (-) TimerEvent: {}
+[26.389053] (-) TimerEvent: {}
+[26.490471] (-) TimerEvent: {}
+[26.594761] (-) TimerEvent: {}
+[26.696022] (-) TimerEvent: {}
+[26.798986] (-) TimerEvent: {}
+[26.899739] (-) TimerEvent: {}
+[27.005125] (-) TimerEvent: {}
+[27.107169] (-) TimerEvent: {}
+[27.208561] (-) TimerEvent: {}
+[27.312423] (-) TimerEvent: {}
+[27.413041] (-) TimerEvent: {}
+[27.515279] (-) TimerEvent: {}
+[27.617994] (-) TimerEvent: {}
+[27.718766] (-) TimerEvent: {}
+[27.820869] (-) TimerEvent: {}
+[27.923007] (-) TimerEvent: {}
+[28.024368] (-) TimerEvent: {}
+[28.126776] (-) TimerEvent: {}
+[28.227494] (-) TimerEvent: {}
+[28.331121] (-) TimerEvent: {}
+[28.433069] (-) TimerEvent: {}
+[28.534022] (-) TimerEvent: {}
+[28.636446] (-) TimerEvent: {}
+[28.740028] (-) TimerEvent: {}
+[28.842983] (-) TimerEvent: {}
+[28.947270] (-) TimerEvent: {}
+[29.048567] (-) TimerEvent: {}
+[29.153072] (-) TimerEvent: {}
+[29.255254] (-) TimerEvent: {}
+[29.362221] (-) TimerEvent: {}
+[29.469312] (-) TimerEvent: {}
+[29.570490] (-) TimerEvent: {}
+[29.677069] (-) TimerEvent: {}
+[29.777591] (-) TimerEvent: {}
+[29.882131] (-) TimerEvent: {}
+[29.985416] (-) TimerEvent: {}
+[30.086276] (-) TimerEvent: {}
+[30.186866] (-) TimerEvent: {}
+[30.291091] (-) TimerEvent: {}
+[30.391826] (-) TimerEvent: {}
+[30.497080] (-) TimerEvent: {}
+[30.599088] (-) TimerEvent: {}
+[30.703058] (-) TimerEvent: {}
+[30.803655] (-) TimerEvent: {}
+[30.906022] (-) TimerEvent: {}
+[31.008527] (-) TimerEvent: {}
+[31.113039] (-) TimerEvent: {}
+[31.213577] (-) TimerEvent: {}
+[31.314138] (-) TimerEvent: {}
+[31.417846] (-) TimerEvent: {}
+[31.518518] (-) TimerEvent: {}
+[31.626227] (-) TimerEvent: {}
+[31.728052] (-) TimerEvent: {}
+[31.830186] (-) TimerEvent: {}
+[31.933714] (-) TimerEvent: {}
+[32.037645] (-) TimerEvent: {}
+[32.139534] (-) TimerEvent: {}
+[32.243348] (-) TimerEvent: {}
+[32.345153] (-) TimerEvent: {}
+[32.451267] (-) TimerEvent: {}
+[32.553629] (-) TimerEvent: {}
+[32.658270] (-) TimerEvent: {}
+[32.765297] (-) TimerEvent: {}
+[32.866223] (-) TimerEvent: {}
+[32.969519] (-) TimerEvent: {}
+[33.072306] (-) TimerEvent: {}
+[33.172964] (-) TimerEvent: {}
+[33.282359] (-) TimerEvent: {}
+[33.383188] (-) TimerEvent: {}
+[33.485666] (-) TimerEvent: {}
+[33.591516] (-) TimerEvent: {}
+[33.693627] (-) TimerEvent: {}
+[33.798193] (-) TimerEvent: {}
+[33.906093] (-) TimerEvent: {}
+[34.007202] (-) TimerEvent: {}
+[34.111444] (-) TimerEvent: {}
+[34.221229] (-) TimerEvent: {}
+[34.321763] (-) TimerEvent: {}
+[34.422798] (-) TimerEvent: {}
+[34.524263] (-) TimerEvent: {}
+[34.628122] (-) TimerEvent: {}
+[34.729047] (-) TimerEvent: {}
+[34.830657] (-) TimerEvent: {}
+[34.937287] (-) TimerEvent: {}
+[35.038165] (-) TimerEvent: {}
+[35.142302] (-) TimerEvent: {}
+[35.248361] (-) TimerEvent: {}
+[35.350290] (-) TimerEvent: {}
+[35.458022] (-) TimerEvent: {}
+[35.563936] (-) TimerEvent: {}
+[35.667630] (-) TimerEvent: {}
+[35.770454] (-) TimerEvent: {}
+[35.874031] (-) TimerEvent: {}
+[35.975722] (-) TimerEvent: {}
+[36.081126] (-) TimerEvent: {}
+[36.183034] (-) TimerEvent: {}
+[36.283729] (-) TimerEvent: {}
+[36.386983] (-) TimerEvent: {}
+[36.495026] (-) TimerEvent: {}
+[36.595596] (-) TimerEvent: {}
+[36.698064] (-) TimerEvent: {}
+[36.798586] (-) TimerEvent: {}
+[36.903271] (-) TimerEvent: {}
+[37.011079] (-) TimerEvent: {}
+[37.114425] (-) TimerEvent: {}
+[37.218739] (-) TimerEvent: {}
+[37.320201] (-) TimerEvent: {}
+[37.421344] (-) TimerEvent: {}
+[37.522110] (-) TimerEvent: {}
+[37.625575] (-) TimerEvent: {}
+[37.728057] (-) TimerEvent: {}
+[37.829369] (-) TimerEvent: {}
+[37.934342] (-) TimerEvent: {}
+[38.037744] (-) TimerEvent: {}
+[38.142062] (-) TimerEvent: {}
+[38.246596] (-) TimerEvent: {}
+[38.350282] (-) TimerEvent: {}
+[38.454457] (-) TimerEvent: {}
+[38.559268] (-) TimerEvent: {}
+[38.663487] (-) TimerEvent: {}
+[38.766557] (-) TimerEvent: {}
+[38.873603] (-) TimerEvent: {}
+[38.975493] (-) TimerEvent: {}
+[39.079690] (-) TimerEvent: {}
+[39.186148] (-) TimerEvent: {}
+[39.291874] (-) TimerEvent: {}
+[39.392391] (-) TimerEvent: {}
+[39.496419] (-) TimerEvent: {}
+[39.599635] (-) TimerEvent: {}
+[39.700282] (-) TimerEvent: {}
+[39.803313] (-) TimerEvent: {}
+[39.907248] (-) TimerEvent: {}
+[40.012731] (-) TimerEvent: {}
+[40.119098] (-) TimerEvent: {}
+[40.220048] (-) TimerEvent: {}
+[40.324387] (-) TimerEvent: {}
+[40.428668] (-) TimerEvent: {}
+[40.529417] (-) TimerEvent: {}
+[40.632077] (-) TimerEvent: {}
+[40.735630] (-) TimerEvent: {}
+[40.840929] (-) TimerEvent: {}
+[40.944156] (-) TimerEvent: {}
+[41.048474] (-) TimerEvent: {}
+[41.153352] (-) TimerEvent: {}
+[41.256246] (-) TimerEvent: {}
+[41.356936] (-) TimerEvent: {}
+[41.464043] (-) TimerEvent: {}
+[41.564929] (-) TimerEvent: {}
+[41.665964] (-) TimerEvent: {}
+[41.767135] (-) TimerEvent: {}
+[41.872190] (-) TimerEvent: {}
+[41.975445] (-) TimerEvent: {}
+[42.076206] (-) TimerEvent: {}
+[42.178082] (-) TimerEvent: {}
+[42.283376] (-) TimerEvent: {}
+[42.387284] (-) TimerEvent: {}
+[42.492527] (-) TimerEvent: {}
+[42.594256] (-) TimerEvent: {}
+[42.695366] (-) TimerEvent: {}
+[42.797561] (-) TimerEvent: {}
+[42.904852] (-) TimerEvent: {}
+[43.007045] (-) TimerEvent: {}
+[43.112535] (-) TimerEvent: {}
+[43.213304] (-) TimerEvent: {}
+[43.314662] (-) TimerEvent: {}
+[43.419058] (-) TimerEvent: {}
+[43.523254] (-) TimerEvent: {}
+[43.627073] (-) TimerEvent: {}
+[43.729834] (-) TimerEvent: {}
+[43.834231] (-) TimerEvent: {}
+[43.940060] (-) TimerEvent: {}
+[44.043952] (-) TimerEvent: {}
+[44.146567] (-) TimerEvent: {}
+[44.248486] (-) TimerEvent: {}
+[44.350273] (-) TimerEvent: {}
+[44.454082] (-) TimerEvent: {}
+[44.554933] (-) TimerEvent: {}
+[44.657205] (-) TimerEvent: {}
+[44.759972] (-) TimerEvent: {}
+[44.864148] (-) TimerEvent: {}
+[44.965223] (-) TimerEvent: {}
+[45.066011] (-) TimerEvent: {}
+[45.168301] (-) TimerEvent: {}
+[45.289987] (-) TimerEvent: {}
+[45.391455] (-) TimerEvent: {}
+[45.494458] (-) TimerEvent: {}
+[45.601307] (-) TimerEvent: {}
+[45.702025] (-) TimerEvent: {}
+[45.809987] (-) TimerEvent: {}
+[45.910458] (-) TimerEvent: {}
+[46.012749] (-) TimerEvent: {}
+[46.114645] (-) TimerEvent: {}
+[46.215617] (-) TimerEvent: {}
+[46.318367] (-) TimerEvent: {}
+[46.424287] (-) TimerEvent: {}
+[46.524792] (-) TimerEvent: {}
+[46.625447] (-) TimerEvent: {}
+[46.728224] (-) TimerEvent: {}
+[46.833715] (-) TimerEvent: {}
+[46.934708] (-) TimerEvent: {}
+[47.038552] (-) TimerEvent: {}
+[47.139042] (-) TimerEvent: {}
+[47.241827] (-) TimerEvent: {}
+[47.345994] (-) TimerEvent: {}
+[47.449547] (-) TimerEvent: {}
+[47.554000] (-) TimerEvent: {}
+[47.654608] (-) TimerEvent: {}
+[47.759578] (-) TimerEvent: {}
+[47.866844] (-) TimerEvent: {}
+[47.969331] (-) TimerEvent: {}
+[48.071376] (-) TimerEvent: {}
+[48.175036] (-) TimerEvent: {}
+[48.277278] (-) TimerEvent: {}
+[48.382891] (-) TimerEvent: {}
+[48.485722] (-) TimerEvent: {}
+[48.590535] (-) TimerEvent: {}
+[48.701306] (-) TimerEvent: {}
+[48.803129] (-) TimerEvent: {}
+[48.904457] (-) TimerEvent: {}
+[49.007598] (-) TimerEvent: {}
+[49.111023] (-) TimerEvent: {}
+[49.217593] (-) TimerEvent: {}
+[49.322081] (-) TimerEvent: {}
+[49.424905] (-) TimerEvent: {}
+[49.530289] (-) TimerEvent: {}
+[49.632211] (-) TimerEvent: {}
+[49.735772] (-) TimerEvent: {}
+[49.840979] (-) TimerEvent: {}
+[49.946429] (-) TimerEvent: {}
+[50.051054] (-) TimerEvent: {}
+[50.153375] (-) TimerEvent: {}
+[50.259005] (-) TimerEvent: {}
+[50.362068] (-) TimerEvent: {}
+[50.471040] (-) TimerEvent: {}
+[50.571982] (-) TimerEvent: {}
+[50.672721] (-) TimerEvent: {}
+[50.776051] (-) TimerEvent: {}
+[50.877945] (-) TimerEvent: {}
+[50.978824] (-) TimerEvent: {}
+[51.079437] (-) TimerEvent: {}
+[51.193090] (-) TimerEvent: {}
+[51.293671] (-) TimerEvent: {}
+[51.394553] (-) TimerEvent: {}
+[51.495430] (-) TimerEvent: {}
+[51.598862] (-) TimerEvent: {}
+[51.699516] (-) TimerEvent: {}
+[51.802445] (-) TimerEvent: {}
+[51.904303] (-) TimerEvent: {}
+[52.005643] (-) TimerEvent: {}
+[52.107235] (demo_cpp_topic) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable turtle_control\x1b[0m\n'}
+[52.107718] (-) TimerEvent: {}
+[52.208735] (-) TimerEvent: {}
+[52.312011] (-) TimerEvent: {}
+[52.412698] (-) TimerEvent: {}
+[52.515074] (-) TimerEvent: {}
+[52.618057] (-) TimerEvent: {}
+[52.721186] (-) TimerEvent: {}
+[52.827070] (-) TimerEvent: {}
+[52.930434] (-) TimerEvent: {}
+[53.032184] (-) TimerEvent: {}
+[53.137627] (-) TimerEvent: {}
+[53.245020] (-) TimerEvent: {}
+[53.345558] (-) TimerEvent: {}
+[53.449773] (-) TimerEvent: {}
+[53.554072] (-) TimerEvent: {}
+[53.658398] (-) TimerEvent: {}
+[53.762200] (-) TimerEvent: {}
+[53.866479] (-) TimerEvent: {}
+[53.970062] (-) TimerEvent: {}
+[54.074007] (-) TimerEvent: {}
+[54.179215] (-) TimerEvent: {}
+[54.284581] (-) TimerEvent: {}
+[54.387309] (-) TimerEvent: {}
+[54.494193] (-) TimerEvent: {}
+[54.596668] (-) TimerEvent: {}
+[54.700134] (-) TimerEvent: {}
+[54.804374] (-) TimerEvent: {}
+[54.907530] (-) TimerEvent: {}
+[55.013022] (-) TimerEvent: {}
+[55.116188] (-) TimerEvent: {}
+[55.206335] (demo_cpp_topic) StdoutLine: {'line': b'[100%] Built target turtle_control\n'}
+[55.220660] (-) TimerEvent: {}
+[55.297589] (demo_cpp_topic) CommandEnded: {'returncode': 0}
+[55.299643] (demo_cpp_topic) JobProgress: {'identifier': 'demo_cpp_topic', 'progress': 'install'}
+[55.331647] (demo_cpp_topic) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_cpp_topic'], 'cwd': '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_cpp_topic', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'funanlu'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/funanlu/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/254/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/funanlu'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.131.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/254/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/254/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/254/usr/share/code/code'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1295'), ('BUNDLED_DEBUGPY_PATH', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'funanlu'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'funanlu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/978,unix/funanlu-VirtualBox:/tmp/.ICE-unix/978'), ('GTK_EXE_PREFIX', '/snap/code/254/usr'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6e309ec4_1afc_4339_919b_509007df3a60'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/254/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-63a597c3ab985100.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/funanlu/.config/Code/User/workspaceStorage/4d30dbe3106867efccd059d67ac1d070/ms-python.python/pythonrc.py'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/funanlu/snap/code/254/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.HC4LT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-d8fd2756f8.sock'), ('GNOME_TERMINAL_SERVICE', ':1.103'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/funanlu/snap/code/254/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic:/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_cpp_topic:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/build/demo_cpp_topic'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', '5ca2cdb34c9fb7a46c506df0bcd76b5b'), ('XDG_DATA_DIRS', '/home/funanlu/snap/code/254/.local/share:/home/funanlu/snap/code/254:/snap/code/254/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_cpp_topic:/home/funanlu/公共的/learn_ros/Chap3/topic_ws/install/demo_python_topic:/opt/ros/humble')]), 'shell': False}
+[55.335825] (-) TimerEvent: {}
+[55.372853] (demo_cpp_topic) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[55.373381] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_cricle\n'}
+[55.374374] (demo_cpp_topic) StdoutLine: {'line': b'-- Installing: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_control\n'}
+[55.392023] (demo_cpp_topic) StdoutLine: {'line': b'-- Set runtime path of "/home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_control" to ""\n'}
+[55.392367] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/package_run_dependencies/demo_cpp_topic\n'}
+[55.392742] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/parent_prefix_path/demo_cpp_topic\n'}
+[55.393142] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.sh\n'}
+[55.394213] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.dsv\n'}
+[55.394838] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.sh\n'}
+[55.396242] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.dsv\n'}
+[55.396580] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.bash\n'}
+[55.396969] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.sh\n'}
+[55.398556] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.zsh\n'}
+[55.399432] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.dsv\n'}
+[55.401081] (demo_cpp_topic) StdoutLine: {'line': b'-- Installing: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.dsv\n'}
+[55.401424] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/packages/demo_cpp_topic\n'}
+[55.401670] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig.cmake\n'}
+[55.401982] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig-version.cmake\n'}
+[55.402276] (demo_cpp_topic) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/\xe5\x85\xac\xe5\x85\xb1\xe7\x9a\x84/learn_ros/Chap3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.xml\n'}
+[55.408019] (demo_cpp_topic) CommandEnded: {'returncode': 0}
+[55.437664] (-) TimerEvent: {}
+[55.540567] (-) TimerEvent: {}
+[55.577298] (demo_cpp_topic) JobEnded: {'identifier': 'demo_cpp_topic', 'rc': 0}
+[55.582481] (-) EventReactorShutdown: {}
