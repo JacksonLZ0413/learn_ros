@@ -1,6 +1,6 @@
 {
   "package_name": "status_interfaces",
   "non_idl_tuples": [
-    "/home/funanlu/公共的/learn_ros/Chap3/topic_practice_ws/src/status_interfaces:msg/SystemStatus.msg"
+    "/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/src/status_interfaces:msg/SystemStatus.msg"
   ]
 }
