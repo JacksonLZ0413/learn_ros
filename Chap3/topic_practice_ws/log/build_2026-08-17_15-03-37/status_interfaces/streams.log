@@ -1,0 +1,155 @@
+[0.118s] Invoking command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces -- -j3 -l3
+[0.895s] [  3%] Built target status_interfaces__rs
+[0.915s] [  6%] Built target status_interfaces__cpp
+[0.970s] [ 15%] Built target status_interfaces__rosidl_generator_c
+[1.283s] [ 25%] Built target status_interfaces__rosidl_typesupport_fastrtps_cpp
+[1.284s] [ 34%] Built target status_interfaces__rosidl_typesupport_introspection_cpp
+[1.406s] [ 34%] Built target ament_cmake_python_copy_status_interfaces
+[1.524s] [ 43%] Built target status_interfaces__rosidl_typesupport_cpp
+[1.782s] [ 53%] Built target status_interfaces__rosidl_typesupport_introspection_c
+[1.794s] [ 62%] Built target status_interfaces__rosidl_typesupport_c
+[1.839s] [ 71%] Built target status_interfaces__rosidl_typesupport_fastrtps_c
+[2.154s] [ 71%] Built target status_interfaces
+[2.492s] [ 75%] Built target status_interfaces__py
+[2.702s] [ 81%] Built target status_interfaces__rosidl_generator_py
+[2.922s] [ 87%] Built target status_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[3.107s] [ 93%] Built target status_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.214s] [100%] Built target status_interfaces__rosidl_typesupport_c__pyext
+[4.410s] running egg_info
+[4.410s] writing status_interfaces.egg-info/PKG-INFO
+[4.415s] writing dependency_links to status_interfaces.egg-info/dependency_links.txt
+[4.418s] writing top-level names to status_interfaces.egg-info/top_level.txt
+[4.440s] reading manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[4.445s] writing manifest file 'status_interfaces.egg-info/SOURCES.txt'
+[4.602s] [100%] Built target ament_cmake_python_build_status_interfaces_egg
+[4.670s] Invoked command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces -- -j3 -l3
+[4.725s] Invoking command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces
+[4.767s] -- Install configuration: ""
+[4.790s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces
+[4.790s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[4.793s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[4.793s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h
+[4.794s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[4.797s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h
+[4.797s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h
+[4.797s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c
+[4.798s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h
+[4.801s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h
+[4.804s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.sh
+[4.804s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.dsv
+[4.806s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so
+[4.807s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[4.810s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[4.812s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[4.813s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h
+[4.816s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.817s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so
+[4.819s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[4.819s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[4.820s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.823s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[4.825s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp
+[4.825s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp
+[4.826s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp
+[4.828s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp
+[4.834s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp
+[4.835s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[4.835s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[4.836s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[4.836s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp
+[4.836s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps
+[4.837s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.843s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[4.844s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[4.844s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[4.847s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.851s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[4.853s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h
+[4.854s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c
+[4.856s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so
+[4.858s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so
+[4.860s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces
+[4.862s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg
+[4.865s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail
+[4.866s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp
+[4.866s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp
+[4.867s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so
+[4.869s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so
+[4.871s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh
+[4.872s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv
+[4.872s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info
+[4.872s] -- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[4.873s] -- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[4.874s] -- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[4.875s] -- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[4.875s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces
+[4.876s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[4.876s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so
+[4.876s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.877s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[4.877s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c
+[4.878s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[4.878s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py
+[4.878s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg
+[4.879s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c
+[4.881s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py
+[4.881s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py
+[4.882s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.057s] Listing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...
+[5.057s] Listing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...
+[5.112s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[5.115s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[5.118s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[5.120s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so
+[5.120s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/rust_packages/status_interfaces
+[5.121s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust
+[5.122s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/Cargo.toml
+[5.127s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src
+[5.130s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/lib.rs
+[5.130s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg
+[5.132s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg/rmw.rs
+[5.135s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg.rs
+[5.136s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/build.rs
+[5.136s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl
+[5.137s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg
+[5.138s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces
+[5.138s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces
+[5.138s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh
+[5.139s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv
+[5.139s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.sh
+[5.139s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.dsv
+[5.140s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.bash
+[5.152s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.sh
+[5.152s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.zsh
+[5.153s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.dsv
+[5.159s] -- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.dsv
+[5.163s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces
+[5.164s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake
+[5.165s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake
+[5.171s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[5.172s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[5.172s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake
+[5.173s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[5.178s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[5.179s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[5.179s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[5.180s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake
+[5.181s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[5.183s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[5.184s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[5.185s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake
+[5.186s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[5.186s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake
+[5.186s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[5.187s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake
+[5.190s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.191s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.191s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[5.192s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[5.194s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[5.194s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[5.194s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[5.195s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake
+[5.199s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake
+[5.200s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.xml
+[5.202s] Invoked command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces

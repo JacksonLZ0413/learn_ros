@@ -1,0 +1,1119 @@
+[0.000000] (-) TimerEvent: {}
+[0.014553] (status_interfaces) JobQueued: {'identifier': 'status_interfaces', 'dependencies': OrderedDict()}
+[0.014811] (status_display) JobQueued: {'identifier': 'status_display', 'dependencies': OrderedDict([('status_interfaces', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces')])}
+[0.014916] (status_publisher) JobQueued: {'identifier': 'status_publisher', 'dependencies': OrderedDict([('status_interfaces', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces')])}
+[0.017569] (status_interfaces) JobStarted: {'identifier': 'status_interfaces'}
+[0.104088] (-) TimerEvent: {}
+[0.164496] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'cmake'}
+[0.172579] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'build'}
+[0.180870] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces', '--', '-j3', '-l3'], 'cwd': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'funanlu'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/funanlu/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/user/lib/x86_64-linux-gnu:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/funanlu'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/funanlu/home/lufunan/learn_ros'), ('TERM_PROGRAM_VERSION', '1.133.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/257/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/257/usr/share/code/code'), ('MANAGERPID', '921'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1081'), ('BUNDLED_DEBUGPY_PATH', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3215'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'funanlu'), ('JOURNAL_STREAM', '8:10334'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'funanlu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/1052,unix/funanlu-VirtualBox:/tmp/.ICE-unix/1052'), ('GTK_EXE_PREFIX', '/snap/code/257/usr'), ('INVOCATION_ID', '32e01e667ed4480391936402c7d0a914'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/257/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-b0db010f9c607b3c.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/funanlu/.config/Code/User/workspaceStorage/bf859d0c2b6a65255966901ebf735c25/ms-python.python/pythonrc.py'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/funanlu/snap/code/257/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0JRNU3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e7c56a1a5.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/funanlu/snap/code/257/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'bc4aad463ecb89a34d945c5f5178eb86'), ('XDG_DATA_DIRS', '/home/funanlu/snap/code/257/.local/share:/home/funanlu/snap/code/257:/snap/code/257/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.214562] (-) TimerEvent: {}
+[0.318155] (-) TimerEvent: {}
+[0.419141] (-) TimerEvent: {}
+[0.531026] (-) TimerEvent: {}
+[0.634126] (-) TimerEvent: {}
+[0.735153] (-) TimerEvent: {}
+[0.835900] (-) TimerEvent: {}
+[0.938250] (-) TimerEvent: {}
+[1.041184] (-) TimerEvent: {}
+[1.143231] (-) TimerEvent: {}
+[1.248144] (-) TimerEvent: {}
+[1.320116] (status_interfaces) StdoutLine: {'line': b'[  3%] Built target status_interfaces__rs\n'}
+[1.357223] (-) TimerEvent: {}
+[1.457806] (status_interfaces) StdoutLine: {'line': b'[  6%] Built target status_interfaces__cpp\n'}
+[1.461181] (-) TimerEvent: {}
+[1.564747] (-) TimerEvent: {}
+[1.668574] (-) TimerEvent: {}
+[1.740373] (status_interfaces) StdoutLine: {'line': b'[  6%] Built target ament_cmake_python_copy_status_interfaces\n'}
+[1.769671] (-) TimerEvent: {}
+[1.874134] (-) TimerEvent: {}
+[1.975057] (-) TimerEvent: {}
+[2.082148] (-) TimerEvent: {}
+[2.114233] (status_interfaces) StdoutLine: {'line': b'[ 15%] Built target status_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[2.182404] (-) TimerEvent: {}
+[2.285461] (-) TimerEvent: {}
+[2.393922] (-) TimerEvent: {}
+[2.416198] (status_interfaces) StdoutLine: {'line': b'[ 25%] Built target status_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[2.497149] (-) TimerEvent: {}
+[2.600168] (-) TimerEvent: {}
+[2.700893] (-) TimerEvent: {}
+[2.716256] (status_interfaces) StdoutLine: {'line': b'[ 34%] Built target status_interfaces__rosidl_typesupport_cpp\n'}
+[2.801429] (-) TimerEvent: {}
+[2.904654] (-) TimerEvent: {}
+[3.008296] (-) TimerEvent: {}
+[3.109773] (-) TimerEvent: {}
+[3.214458] (-) TimerEvent: {}
+[3.316254] (-) TimerEvent: {}
+[3.431162] (-) TimerEvent: {}
+[3.532929] (-) TimerEvent: {}
+[3.635565] (-) TimerEvent: {}
+[3.743640] (-) TimerEvent: {}
+[3.848096] (-) TimerEvent: {}
+[3.950843] (-) TimerEvent: {}
+[4.059168] (-) TimerEvent: {}
+[4.176929] (-) TimerEvent: {}
+[4.280502] (-) TimerEvent: {}
+[4.381672] (-) TimerEvent: {}
+[4.485384] (-) TimerEvent: {}
+[4.587435] (-) TimerEvent: {}
+[4.690718] (-) TimerEvent: {}
+[4.792500] (-) TimerEvent: {}
+[4.896122] (-) TimerEvent: {}
+[4.946241] (status_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[4.947029] (status_interfaces) StdoutLine: {'line': b'writing status_interfaces.egg-info/PKG-INFO\n'}
+[4.952352] (status_interfaces) StdoutLine: {'line': b'writing dependency_links to status_interfaces.egg-info/dependency_links.txt\n'}
+[4.953441] (status_interfaces) StdoutLine: {'line': b'writing top-level names to status_interfaces.egg-info/top_level.txt\n'}
+[4.968577] (status_interfaces) StdoutLine: {'line': b"reading manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[4.988734] (status_interfaces) StdoutLine: {'line': b"writing manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[4.996760] (-) TimerEvent: {}
+[5.099043] (-) TimerEvent: {}
+[5.200984] (-) TimerEvent: {}
+[5.265560] (status_interfaces) StdoutLine: {'line': b'[ 34%] Built target ament_cmake_python_build_status_interfaces_egg\n'}
+[5.301129] (-) TimerEvent: {}
+[5.403521] (-) TimerEvent: {}
+[5.504675] (-) TimerEvent: {}
+[5.606623] (-) TimerEvent: {}
+[5.656639] (status_interfaces) StdoutLine: {'line': b'[ 43%] Built target status_interfaces__rosidl_generator_c\n'}
+[5.707017] (-) TimerEvent: {}
+[5.812006] (-) TimerEvent: {}
+[5.904938] (status_interfaces) StdoutLine: {'line': b'[ 53%] Built target status_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[5.918250] (-) TimerEvent: {}
+[6.021693] (-) TimerEvent: {}
+[6.118299] (status_interfaces) StdoutLine: {'line': b'[ 62%] Built target status_interfaces__rosidl_typesupport_c\n'}
+[6.123275] (-) TimerEvent: {}
+[6.225254] (-) TimerEvent: {}
+[6.326781] (-) TimerEvent: {}
+[6.382033] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target status_interfaces__rosidl_typesupport_introspection_c\n'}
+[6.429299] (-) TimerEvent: {}
+[6.552408] (-) TimerEvent: {}
+[6.655649] (-) TimerEvent: {}
+[6.672777] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target status_interfaces\n'}
+[6.756264] (-) TimerEvent: {}
+[6.861402] (-) TimerEvent: {}
+[6.970633] (-) TimerEvent: {}
+[6.979543] (status_interfaces) StdoutLine: {'line': b'[ 75%] Built target status_interfaces__py\n'}
+[7.074171] (-) TimerEvent: {}
+[7.176086] (-) TimerEvent: {}
+[7.291116] (-) TimerEvent: {}
+[7.354564] (status_interfaces) StdoutLine: {'line': b'[ 81%] Built target status_interfaces__rosidl_generator_py\n'}
+[7.391563] (-) TimerEvent: {}
+[7.492241] (-) TimerEvent: {}
+[7.593900] (-) TimerEvent: {}
+[7.640131] (status_interfaces) StdoutLine: {'line': b'[ 87%] Built target status_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[7.694306] (-) TimerEvent: {}
+[7.800620] (-) TimerEvent: {}
+[7.906349] (-) TimerEvent: {}
+[7.909808] (status_interfaces) StdoutLine: {'line': b'[ 93%] Built target status_interfaces__rosidl_typesupport_c__pyext\n'}
+[8.008590] (-) TimerEvent: {}
+[8.090588] (status_interfaces) StdoutLine: {'line': b'[100%] Built target status_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[8.115203] (-) TimerEvent: {}
+[8.190067] (status_interfaces) CommandEnded: {'returncode': 0}
+[8.198060] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'install'}
+[8.218086] (-) TimerEvent: {}
+[8.325167] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces'], 'cwd': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'funanlu'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/funanlu/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/user/lib/x86_64-linux-gnu:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/funanlu'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/funanlu/home/lufunan/learn_ros'), ('TERM_PROGRAM_VERSION', '1.133.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/257/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/257/usr/share/code/code'), ('MANAGERPID', '921'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1081'), ('BUNDLED_DEBUGPY_PATH', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3215'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'funanlu'), ('JOURNAL_STREAM', '8:10334'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'funanlu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/1052,unix/funanlu-VirtualBox:/tmp/.ICE-unix/1052'), ('GTK_EXE_PREFIX', '/snap/code/257/usr'), ('INVOCATION_ID', '32e01e667ed4480391936402c7d0a914'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/257/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-b0db010f9c607b3c.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/funanlu/.config/Code/User/workspaceStorage/bf859d0c2b6a65255966901ebf735c25/ms-python.python/pythonrc.py'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/funanlu/snap/code/257/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0JRNU3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e7c56a1a5.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/funanlu/snap/code/257/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'bc4aad463ecb89a34d945c5f5178eb86'), ('XDG_DATA_DIRS', '/home/funanlu/snap/code/257/.local/share:/home/funanlu/snap/code/257:/snap/code/257/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[8.343271] (-) TimerEvent: {}
+[8.446631] (-) TimerEvent: {}
+[8.518452] (status_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.530492] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces\n'}
+[8.531053] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[8.531491] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[8.534739] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h\n'}
+[8.537834] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[8.538329] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h\n'}
+[8.538668] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h\n'}
+[8.540496] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c\n'}
+[8.541186] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h\n'}
+[8.541552] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[8.544152] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.sh\n'}
+[8.544861] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.dsv\n'}
+[8.545425] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so\n'}
+[8.546999] (-) TimerEvent: {}
+[8.557115] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[8.557565] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[8.558394] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[8.558736] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h\n'}
+[8.561327] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[8.561738] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[8.562265] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[8.564201] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[8.564585] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[8.564868] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[8.565917] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp\n'}
+[8.566527] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp\n'}
+[8.568758] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp\n'}
+[8.569366] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp\n'}
+[8.569841] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp\n'}
+[8.572740] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[8.573290] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[8.573670] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[8.576651] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[8.577428] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps\n'}
+[8.577829] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[8.584955] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[8.586157] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[8.586706] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[8.589400] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[8.591348] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[8.591629] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h\n'}
+[8.592133] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c\n'}
+[8.592513] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[8.592815] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so\n'}
+[8.595483] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[8.595834] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[8.596296] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[8.596577] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp\n'}
+[8.596901] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[8.599465] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[8.599791] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so\n'}
+[8.600215] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh\n'}
+[8.632484] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv\n'}
+[8.632944] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info\n'}
+[8.636369] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[8.636881] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[8.637385] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[8.637737] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[8.639334] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces\n'}
+[8.639780] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[8.644743] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so\n'}
+[8.645295] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[8.645935] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.648559] (-) TimerEvent: {}
+[8.649462] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[8.653249] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.653766] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py\n'}
+[8.654220] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg\n'}
+[8.654594] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c\n'}
+[8.654883] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py\n'}
+[8.655943] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py\n'}
+[8.656458] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.748826] (-) TimerEvent: {}
+[8.850946] (-) TimerEvent: {}
+[8.953875] (-) TimerEvent: {}
+[8.955023] (status_interfaces) StdoutLine: {'line': b"Listing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...\n"}
+[8.955724] (status_interfaces) StdoutLine: {'line': b"Listing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...\n"}
+[8.989818] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.993931] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.000809] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[9.004642] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so\n'}
+[9.011821] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/rust_packages/status_interfaces\n'}
+[9.012653] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust\n'}
+[9.018493] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/Cargo.toml\n'}
+[9.023393] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src\n'}
+[9.023944] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/lib.rs\n'}
+[9.026555] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg\n'}
+[9.026941] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg/rmw.rs\n'}
+[9.042583] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg.rs\n'}
+[9.047306] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/build.rs\n'}
+[9.047661] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl\n'}
+[9.048201] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg\n'}
+[9.048606] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces\n'}
+[9.050234] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces\n'}
+[9.050660] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh\n'}
+[9.051487] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv\n'}
+[9.051836] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.sh\n'}
+[9.054931] (-) TimerEvent: {}
+[9.055419] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.dsv\n'}
+[9.057331] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.bash\n'}
+[9.058754] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.sh\n'}
+[9.060107] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.zsh\n'}
+[9.061844] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.dsv\n'}
+[9.063805] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.dsv\n'}
+[9.066655] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces\n'}
+[9.070293] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake\n'}
+[9.072699] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[9.075775] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[9.078880] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[9.081287] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake\n'}
+[9.084273] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[9.086331] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[9.090177] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[9.091321] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[9.097498] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[9.098063] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[9.102283] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[9.102737] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[9.106197] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[9.106806] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[9.111547] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake\n'}
+[9.112092] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[9.112437] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[9.119435] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[9.120167] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[9.120717] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[9.148735] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[9.149243] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[9.149573] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[9.149824] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[9.152419] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake\n'}
+[9.152746] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake\n'}
+[9.153141] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.xml\n'}
+[9.155133] (-) TimerEvent: {}
+[9.172224] (status_interfaces) CommandEnded: {'returncode': 0}
+[9.258669] (-) TimerEvent: {}
+[9.364125] (-) TimerEvent: {}
+[9.411335] (status_interfaces) JobEnded: {'identifier': 'status_interfaces', 'rc': 0}
+[9.417880] (status_display) JobStarted: {'identifier': 'status_display'}
+[9.469269] (-) TimerEvent: {}
+[9.475861] (status_publisher) JobStarted: {'identifier': 'status_publisher'}
+[9.569307] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'cmake'}
+[9.569480] (-) TimerEvent: {}
+[9.579237] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'build'}
+[9.583344] (status_display) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display', '--', '-j3', '-l3'], 'cwd': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'funanlu'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/funanlu/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib:/user/lib/x86_64-linux-gnu:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/funanlu'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/funanlu/home/lufunan/learn_ros'), ('TERM_PROGRAM_VERSION', '1.133.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/257/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/257/usr/share/code/code'), ('MANAGERPID', '921'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1081'), ('BUNDLED_DEBUGPY_PATH', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3215'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'funanlu'), ('JOURNAL_STREAM', '8:10334'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'funanlu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/1052,unix/funanlu-VirtualBox:/tmp/.ICE-unix/1052'), ('GTK_EXE_PREFIX', '/snap/code/257/usr'), ('INVOCATION_ID', '32e01e667ed4480391936402c7d0a914'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/257/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-b0db010f9c607b3c.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/funanlu/.config/Code/User/workspaceStorage/bf859d0c2b6a65255966901ebf735c25/ms-python.python/pythonrc.py'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/funanlu/snap/code/257/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0JRNU3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e7c56a1a5.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/funanlu/snap/code/257/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'bc4aad463ecb89a34d945c5f5178eb86'), ('XDG_DATA_DIRS', '/home/funanlu/snap/code/257/.local/share:/home/funanlu/snap/code/257:/snap/code/257/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/opt/ros/humble')]), 'shell': False}
+[9.672621] (-) TimerEvent: {}
+[9.785172] (-) TimerEvent: {}
+[9.886080] (-) TimerEvent: {}
+[9.990908] (-) TimerEvent: {}
+[10.092578] (-) TimerEvent: {}
+[10.193541] (-) TimerEvent: {}
+[10.294324] (-) TimerEvent: {}
+[10.395234] (-) TimerEvent: {}
+[10.501211] (-) TimerEvent: {}
+[10.618752] (-) TimerEvent: {}
+[10.729291] (-) TimerEvent: {}
+[10.832836] (-) TimerEvent: {}
+[10.853791] (status_display) StdoutLine: {'line': b'[ 50%] Built target hello_qt\n'}
+[10.935413] (-) TimerEvent: {}
+[11.038947] (-) TimerEvent: {}
+[11.073483] (status_display) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target sys_status_display\x1b[0m\n'}
+[11.141145] (-) TimerEvent: {}
+[11.243155] (-) TimerEvent: {}
+[11.346395] (-) TimerEvent: {}
+[11.451584] (-) TimerEvent: {}
+[11.555148] (-) TimerEvent: {}
+[11.560273] (status_display) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o\x1b[0m\n'}
+[11.656659] (-) TimerEvent: {}
+[11.766307] (-) TimerEvent: {}
+[11.870221] (-) TimerEvent: {}
+[11.975129] (-) TimerEvent: {}
+[12.079260] (-) TimerEvent: {}
+[12.189220] (-) TimerEvent: {}
+[12.291655] (-) TimerEvent: {}
+[12.393094] (-) TimerEvent: {}
+[12.498120] (-) TimerEvent: {}
+[12.604057] (-) TimerEvent: {}
+[12.706810] (-) TimerEvent: {}
+[12.810233] (-) TimerEvent: {}
+[12.914407] (-) TimerEvent: {}
+[13.026632] (-) TimerEvent: {}
+[13.134008] (-) TimerEvent: {}
+[13.235379] (-) TimerEvent: {}
+[13.341201] (-) TimerEvent: {}
+[13.443817] (-) TimerEvent: {}
+[13.549592] (-) TimerEvent: {}
+[13.652453] (-) TimerEvent: {}
+[13.773750] (-) TimerEvent: {}
+[13.879676] (-) TimerEvent: {}
+[13.988605] (-) TimerEvent: {}
+[14.093612] (-) TimerEvent: {}
+[14.195443] (-) TimerEvent: {}
+[14.297459] (-) TimerEvent: {}
+[14.401801] (-) TimerEvent: {}
+[14.502432] (-) TimerEvent: {}
+[14.604817] (-) TimerEvent: {}
+[14.708252] (-) TimerEvent: {}
+[14.811499] (-) TimerEvent: {}
+[14.912158] (-) TimerEvent: {}
+[15.014583] (-) TimerEvent: {}
+[15.118229] (-) TimerEvent: {}
+[15.222968] (-) TimerEvent: {}
+[15.325627] (-) TimerEvent: {}
+[15.427482] (-) TimerEvent: {}
+[15.531111] (-) TimerEvent: {}
+[15.635177] (-) TimerEvent: {}
+[15.737307] (-) TimerEvent: {}
+[15.838562] (-) TimerEvent: {}
+[15.942711] (-) TimerEvent: {}
+[16.044243] (-) TimerEvent: {}
+[16.146383] (-) TimerEvent: {}
+[16.249442] (-) TimerEvent: {}
+[16.350157] (-) TimerEvent: {}
+[16.462901] (-) TimerEvent: {}
+[16.570919] (-) TimerEvent: {}
+[16.671883] (-) TimerEvent: {}
+[16.775697] (-) TimerEvent: {}
+[16.876549] (-) TimerEvent: {}
+[16.980214] (-) TimerEvent: {}
+[17.085826] (-) TimerEvent: {}
+[17.187680] (-) TimerEvent: {}
+[17.293900] (-) TimerEvent: {}
+[17.396140] (-) TimerEvent: {}
+[17.499109] (-) TimerEvent: {}
+[17.605243] (-) TimerEvent: {}
+[17.684140] (status_publisher) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/status_publisher', 'build', '--build-base', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build', 'install', '--record', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log', '--install-scripts', '$base/lib/status_publisher', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/src/status_publisher', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:zh', 'USER': 'funanlu', 'FONTCONFIG_PATH': '/etc/fonts', 'GIO_MODULE_DIR': '/home/funanlu/snap/code/common/.cache/gio-modules', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'GTK_EXE_PREFIX_VSCODE_SNAP_ORIG': '', 'GDK_BACKEND_VSCODE_SNAP_ORIG': '', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib:/user/lib/x86_64-linux-gnu:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/funanlu', 'CHROME_DESKTOP': 'code.desktop', 'LOCPATH_VSCODE_SNAP_ORIG': '', 'OLDPWD': '/home/funanlu/home/lufunan/learn_ros', 'TERM_PROGRAM_VERSION': '1.133.0', 'DESKTOP_SESSION': 'ubuntu', 'GTK_PATH': '/snap/code/257/usr/lib/x86_64-linux-gnu/gtk-3.0', 'XDG_DATA_HOME_VSCODE_SNAP_ORIG': '', 'GTK_IM_MODULE_FILE': '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_MAIN': '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/snap/code/257/usr/share/code/code', 'MANAGERPID': '921', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '1081', 'BUNDLED_DEBUGPY_PATH': '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '3215', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'funanlu', 'JOURNAL_STREAM': '8:10334', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_SESSION_CLASS': 'user', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'funanlu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/1052,unix/funanlu-VirtualBox:/tmp/.ICE-unix/1052', 'GTK_EXE_PREFIX': '/snap/code/257/usr', 'INVOCATION_ID': '32e01e667ed4480391936402c7d0a914', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LOCPATH': '/snap/code/257/usr/lib/locale', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-b0db010f9c607b3c.txt', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/funanlu/.config/Code/User/workspaceStorage/bf859d0c2b6a65255966901ebf735c25/ms-python.python/pythonrc.py', 'GIO_MODULE_DIR_VSCODE_SNAP_ORIG': '', 'XDG_DATA_HOME': '/home/funanlu/snap/code/257/.local/share', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.0JRNU3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-3e7c56a1a5.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/funanlu/snap/code/257/.local/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GTK_PATH_VSCODE_SNAP_ORIG': '', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG': '', 'GJS_DEBUG_OUTPUT': 'stderr', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': 'bc4aad463ecb89a34d945c5f5178eb86', 'XDG_DATA_DIRS': '/home/funanlu/snap/code/257/.local/share:/home/funanlu/snap/code/257:/snap/code/257/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces'}, 'shell': False}
+[17.712338] (-) TimerEvent: {}
+[17.820882] (-) TimerEvent: {}
+[17.923100] (-) TimerEvent: {}
+[18.025594] (-) TimerEvent: {}
+[18.128540] (-) TimerEvent: {}
+[18.230066] (-) TimerEvent: {}
+[18.341779] (-) TimerEvent: {}
+[18.447125] (-) TimerEvent: {}
+[18.556392] (-) TimerEvent: {}
+[18.660409] (-) TimerEvent: {}
+[18.795131] (-) TimerEvent: {}
+[18.898852] (-) TimerEvent: {}
+[19.002880] (-) TimerEvent: {}
+[19.103707] (-) TimerEvent: {}
+[19.204637] (-) TimerEvent: {}
+[19.305708] (-) TimerEvent: {}
+[19.409041] (-) TimerEvent: {}
+[19.511194] (-) TimerEvent: {}
+[19.613487] (-) TimerEvent: {}
+[19.717526] (-) TimerEvent: {}
+[19.820122] (-) TimerEvent: {}
+[19.920937] (-) TimerEvent: {}
+[20.022168] (-) TimerEvent: {}
+[20.129142] (-) TimerEvent: {}
+[20.234158] (-) TimerEvent: {}
+[20.334930] (-) TimerEvent: {}
+[20.439951] (-) TimerEvent: {}
+[20.543403] (-) TimerEvent: {}
+[20.644393] (-) TimerEvent: {}
+[20.748686] (-) TimerEvent: {}
+[20.849805] (-) TimerEvent: {}
+[20.954458] (-) TimerEvent: {}
+[21.057797] (-) TimerEvent: {}
+[21.073137] (status_publisher) StdoutLine: {'line': b'running egg_info\n'}
+[21.079265] (status_publisher) StdoutLine: {'line': b'writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO\n'}
+[21.088376] (status_publisher) StdoutLine: {'line': b'writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt\n'}
+[21.091368] (status_publisher) StdoutLine: {'line': b'writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt\n'}
+[21.092251] (status_publisher) StdoutLine: {'line': b'writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt\n'}
+[21.098177] (status_publisher) StdoutLine: {'line': b'writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt\n'}
+[21.121133] (status_publisher) StdoutLine: {'line': b"reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'\n"}
+[21.131283] (status_publisher) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[21.154238] (status_publisher) StdoutLine: {'line': b"writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'\n"}
+[21.154693] (status_publisher) StdoutLine: {'line': b'running build\n'}
+[21.154934] (status_publisher) StdoutLine: {'line': b'running build_py\n'}
+[21.155313] (status_publisher) StdoutLine: {'line': b'running install\n'}
+[21.155682] (status_publisher) StdoutLine: {'line': b'running install_lib\n'}
+[21.167126] (status_publisher) StdoutLine: {'line': b'running install_data\n'}
+[21.167531] (-) TimerEvent: {}
+[21.167868] (status_publisher) StdoutLine: {'line': b'running install_egg_info\n'}
+[21.194677] (status_publisher) StdoutLine: {'line': b"removing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[21.201451] (status_publisher) StdoutLine: {'line': b'Copying ../../build/status_publisher/status_publisher.egg-info to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info\n'}
+[21.221158] (status_publisher) StdoutLine: {'line': b'running install_scripts\n'}
+[21.271099] (-) TimerEvent: {}
+[21.373259] (-) TimerEvent: {}
+[21.449644] (status_publisher) StdoutLine: {'line': b'Installing sys_status_pub.py script to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/status_publisher\n'}
+[21.462056] (status_publisher) StdoutLine: {'line': b"writing list of installed files to '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log'\n"}
+[21.473433] (-) TimerEvent: {}
+[21.578015] (-) TimerEvent: {}
+[21.681172] (status_publisher) CommandEnded: {'returncode': 0}
+[21.686334] (-) TimerEvent: {}
+[21.759125] (status_publisher) JobEnded: {'identifier': 'status_publisher', 'rc': 0}
+[21.786446] (-) TimerEvent: {}
+[21.887092] (-) TimerEvent: {}
+[21.989628] (-) TimerEvent: {}
+[22.091122] (-) TimerEvent: {}
+[22.191751] (-) TimerEvent: {}
+[22.295129] (-) TimerEvent: {}
+[22.395848] (-) TimerEvent: {}
+[22.497483] (-) TimerEvent: {}
+[22.600563] (-) TimerEvent: {}
+[22.703235] (-) TimerEvent: {}
+[22.805667] (-) TimerEvent: {}
+[22.909858] (-) TimerEvent: {}
+[23.015336] (-) TimerEvent: {}
+[23.118645] (-) TimerEvent: {}
+[23.223810] (-) TimerEvent: {}
+[23.327713] (-) TimerEvent: {}
+[23.429135] (-) TimerEvent: {}
+[23.533622] (-) TimerEvent: {}
+[23.636797] (-) TimerEvent: {}
+[23.738878] (-) TimerEvent: {}
+[23.841416] (-) TimerEvent: {}
+[23.947542] (-) TimerEvent: {}
+[24.051459] (-) TimerEvent: {}
+[24.154131] (-) TimerEvent: {}
+[24.268501] (-) TimerEvent: {}
+[24.369476] (-) TimerEvent: {}
+[24.471006] (-) TimerEvent: {}
+[24.572437] (-) TimerEvent: {}
+[24.674528] (-) TimerEvent: {}
+[24.778553] (-) TimerEvent: {}
+[24.888572] (-) TimerEvent: {}
+[24.991673] (-) TimerEvent: {}
+[25.092920] (-) TimerEvent: {}
+[25.196154] (-) TimerEvent: {}
+[25.296875] (-) TimerEvent: {}
+[25.398413] (-) TimerEvent: {}
+[25.500785] (-) TimerEvent: {}
+[25.602140] (-) TimerEvent: {}
+[25.708576] (-) TimerEvent: {}
+[25.815525] (-) TimerEvent: {}
+[25.916233] (-) TimerEvent: {}
+[26.020265] (-) TimerEvent: {}
+[26.121358] (-) TimerEvent: {}
+[26.222168] (-) TimerEvent: {}
+[26.324138] (-) TimerEvent: {}
+[26.425668] (-) TimerEvent: {}
+[26.557238] (-) TimerEvent: {}
+[26.660511] (-) TimerEvent: {}
+[26.764861] (-) TimerEvent: {}
+[26.868036] (-) TimerEvent: {}
+[26.976509] (-) TimerEvent: {}
+[27.077169] (-) TimerEvent: {}
+[27.182187] (-) TimerEvent: {}
+[27.287538] (-) TimerEvent: {}
+[27.392343] (-) TimerEvent: {}
+[27.496197] (-) TimerEvent: {}
+[27.599675] (-) TimerEvent: {}
+[27.703190] (-) TimerEvent: {}
+[27.805850] (-) TimerEvent: {}
+[27.911842] (-) TimerEvent: {}
+[28.015157] (-) TimerEvent: {}
+[28.116406] (-) TimerEvent: {}
+[28.219292] (-) TimerEvent: {}
+[28.320393] (-) TimerEvent: {}
+[28.424445] (-) TimerEvent: {}
+[28.526661] (-) TimerEvent: {}
+[28.629113] (-) TimerEvent: {}
+[28.730877] (-) TimerEvent: {}
+[28.831859] (-) TimerEvent: {}
+[28.936367] (-) TimerEvent: {}
+[29.037146] (-) TimerEvent: {}
+[29.139623] (-) TimerEvent: {}
+[29.243266] (-) TimerEvent: {}
+[29.347113] (-) TimerEvent: {}
+[29.448051] (-) TimerEvent: {}
+[29.552146] (-) TimerEvent: {}
+[29.655577] (-) TimerEvent: {}
+[29.762171] (-) TimerEvent: {}
+[29.897031] (-) TimerEvent: {}
+[29.998495] (-) TimerEvent: {}
+[30.101262] (-) TimerEvent: {}
+[30.209168] (-) TimerEvent: {}
+[30.312744] (-) TimerEvent: {}
+[30.413606] (-) TimerEvent: {}
+[30.514611] (-) TimerEvent: {}
+[30.615369] (-) TimerEvent: {}
+[30.718162] (-) TimerEvent: {}
+[30.820167] (-) TimerEvent: {}
+[30.920826] (-) TimerEvent: {}
+[31.029161] (-) TimerEvent: {}
+[31.131644] (-) TimerEvent: {}
+[31.233197] (-) TimerEvent: {}
+[31.336741] (-) TimerEvent: {}
+[31.441926] (-) TimerEvent: {}
+[31.546430] (-) TimerEvent: {}
+[31.649740] (-) TimerEvent: {}
+[31.753208] (-) TimerEvent: {}
+[31.853788] (-) TimerEvent: {}
+[31.955737] (-) TimerEvent: {}
+[32.069183] (-) TimerEvent: {}
+[32.172694] (-) TimerEvent: {}
+[32.273912] (-) TimerEvent: {}
+[32.375193] (-) TimerEvent: {}
+[32.477274] (-) TimerEvent: {}
+[32.579513] (-) TimerEvent: {}
+[32.682276] (-) TimerEvent: {}
+[32.783199] (-) TimerEvent: {}
+[32.886180] (-) TimerEvent: {}
+[32.990153] (-) TimerEvent: {}
+[33.097032] (-) TimerEvent: {}
+[33.201390] (-) TimerEvent: {}
+[33.303466] (-) TimerEvent: {}
+[33.421231] (-) TimerEvent: {}
+[33.523498] (-) TimerEvent: {}
+[33.625572] (-) TimerEvent: {}
+[33.728228] (-) TimerEvent: {}
+[33.831387] (-) TimerEvent: {}
+[33.935105] (-) TimerEvent: {}
+[34.037646] (-) TimerEvent: {}
+[34.138750] (-) TimerEvent: {}
+[34.240600] (-) TimerEvent: {}
+[34.346221] (-) TimerEvent: {}
+[34.448328] (-) TimerEvent: {}
+[34.551762] (-) TimerEvent: {}
+[34.653683] (-) TimerEvent: {}
+[34.765293] (-) TimerEvent: {}
+[34.871122] (-) TimerEvent: {}
+[34.976098] (-) TimerEvent: {}
+[35.077063] (-) TimerEvent: {}
+[35.179153] (-) TimerEvent: {}
+[35.279884] (-) TimerEvent: {}
+[35.381833] (-) TimerEvent: {}
+[35.485519] (-) TimerEvent: {}
+[35.590236] (-) TimerEvent: {}
+[35.691985] (-) TimerEvent: {}
+[35.796542] (-) TimerEvent: {}
+[35.899119] (-) TimerEvent: {}
+[36.001841] (-) TimerEvent: {}
+[36.104789] (-) TimerEvent: {}
+[36.206212] (-) TimerEvent: {}
+[36.309366] (-) TimerEvent: {}
+[36.411919] (-) TimerEvent: {}
+[36.515874] (-) TimerEvent: {}
+[36.622731] (-) TimerEvent: {}
+[36.723728] (-) TimerEvent: {}
+[36.826744] (-) TimerEvent: {}
+[36.928968] (-) TimerEvent: {}
+[37.029789] (-) TimerEvent: {}
+[37.138758] (-) TimerEvent: {}
+[37.262440] (-) TimerEvent: {}
+[37.366744] (-) TimerEvent: {}
+[37.472369] (-) TimerEvent: {}
+[37.581229] (-) TimerEvent: {}
+[37.682290] (-) TimerEvent: {}
+[37.784437] (-) TimerEvent: {}
+[37.885323] (-) TimerEvent: {}
+[37.994696] (-) TimerEvent: {}
+[38.095446] (-) TimerEvent: {}
+[38.200169] (-) TimerEvent: {}
+[38.310188] (-) TimerEvent: {}
+[38.414276] (-) TimerEvent: {}
+[38.566131] (-) TimerEvent: {}
+[38.678248] (-) TimerEvent: {}
+[38.795654] (-) TimerEvent: {}
+[38.912630] (-) TimerEvent: {}
+[39.013760] (-) TimerEvent: {}
+[39.115312] (-) TimerEvent: {}
+[39.218167] (-) TimerEvent: {}
+[39.325213] (-) TimerEvent: {}
+[39.442698] (-) TimerEvent: {}
+[39.544147] (-) TimerEvent: {}
+[39.655676] (-) TimerEvent: {}
+[39.765580] (-) TimerEvent: {}
+[39.872198] (-) TimerEvent: {}
+[39.972856] (-) TimerEvent: {}
+[40.085474] (-) TimerEvent: {}
+[40.187689] (-) TimerEvent: {}
+[40.288438] (-) TimerEvent: {}
+[40.390412] (-) TimerEvent: {}
+[40.491345] (-) TimerEvent: {}
+[40.592008] (-) TimerEvent: {}
+[40.706296] (-) TimerEvent: {}
+[40.807119] (-) TimerEvent: {}
+[40.925567] (-) TimerEvent: {}
+[41.029701] (-) TimerEvent: {}
+[41.130760] (-) TimerEvent: {}
+[41.231816] (-) TimerEvent: {}
+[41.334700] (-) TimerEvent: {}
+[41.435387] (-) TimerEvent: {}
+[41.538201] (-) TimerEvent: {}
+[41.639341] (-) TimerEvent: {}
+[41.740423] (-) TimerEvent: {}
+[41.842051] (-) TimerEvent: {}
+[41.943535] (-) TimerEvent: {}
+[42.047469] (-) TimerEvent: {}
+[42.149425] (-) TimerEvent: {}
+[42.260526] (-) TimerEvent: {}
+[42.364478] (-) TimerEvent: {}
+[42.465108] (-) TimerEvent: {}
+[42.567284] (-) TimerEvent: {}
+[42.669627] (-) TimerEvent: {}
+[42.774585] (-) TimerEvent: {}
+[42.875516] (-) TimerEvent: {}
+[42.977683] (-) TimerEvent: {}
+[43.079140] (-) TimerEvent: {}
+[43.183705] (-) TimerEvent: {}
+[43.285188] (-) TimerEvent: {}
+[43.400325] (-) TimerEvent: {}
+[43.501593] (-) TimerEvent: {}
+[43.604210] (-) TimerEvent: {}
+[43.705351] (-) TimerEvent: {}
+[43.807402] (-) TimerEvent: {}
+[43.909671] (-) TimerEvent: {}
+[44.010401] (-) TimerEvent: {}
+[44.112980] (-) TimerEvent: {}
+[44.215149] (-) TimerEvent: {}
+[44.319145] (-) TimerEvent: {}
+[44.419771] (-) TimerEvent: {}
+[44.522150] (-) TimerEvent: {}
+[44.624510] (-) TimerEvent: {}
+[44.734447] (-) TimerEvent: {}
+[44.851303] (-) TimerEvent: {}
+[44.960942] (-) TimerEvent: {}
+[45.071422] (-) TimerEvent: {}
+[45.181500] (-) TimerEvent: {}
+[45.299731] (-) TimerEvent: {}
+[45.413192] (-) TimerEvent: {}
+[45.519162] (-) TimerEvent: {}
+[45.628118] (-) TimerEvent: {}
+[45.731135] (-) TimerEvent: {}
+[45.836164] (-) TimerEvent: {}
+[45.936802] (-) TimerEvent: {}
+[46.051446] (-) TimerEvent: {}
+[46.161119] (-) TimerEvent: {}
+[46.277068] (-) TimerEvent: {}
+[46.390397] (-) TimerEvent: {}
+[46.505268] (-) TimerEvent: {}
+[46.608539] (-) TimerEvent: {}
+[46.723153] (-) TimerEvent: {}
+[46.856131] (-) TimerEvent: {}
+[46.962049] (-) TimerEvent: {}
+[47.085330] (-) TimerEvent: {}
+[47.191382] (-) TimerEvent: {}
+[47.293255] (-) TimerEvent: {}
+[47.395601] (-) TimerEvent: {}
+[47.496613] (-) TimerEvent: {}
+[47.600148] (-) TimerEvent: {}
+[47.703122] (-) TimerEvent: {}
+[47.804341] (-) TimerEvent: {}
+[47.916960] (-) TimerEvent: {}
+[48.029134] (-) TimerEvent: {}
+[48.145240] (-) TimerEvent: {}
+[48.246519] (-) TimerEvent: {}
+[48.347762] (-) TimerEvent: {}
+[48.450141] (-) TimerEvent: {}
+[48.552459] (-) TimerEvent: {}
+[48.653119] (-) TimerEvent: {}
+[48.763172] (-) TimerEvent: {}
+[48.873173] (-) TimerEvent: {}
+[48.997157] (-) TimerEvent: {}
+[49.099391] (-) TimerEvent: {}
+[49.201041] (-) TimerEvent: {}
+[49.303150] (-) TimerEvent: {}
+[49.404240] (-) TimerEvent: {}
+[49.506702] (-) TimerEvent: {}
+[49.608121] (-) TimerEvent: {}
+[49.710773] (-) TimerEvent: {}
+[49.811339] (-) TimerEvent: {}
+[49.912758] (-) TimerEvent: {}
+[50.017135] (-) TimerEvent: {}
+[50.117871] (-) TimerEvent: {}
+[50.220164] (-) TimerEvent: {}
+[50.322881] (-) TimerEvent: {}
+[50.425097] (-) TimerEvent: {}
+[50.527077] (-) TimerEvent: {}
+[50.628605] (-) TimerEvent: {}
+[50.731127] (-) TimerEvent: {}
+[50.842169] (-) TimerEvent: {}
+[50.942919] (-) TimerEvent: {}
+[51.045462] (-) TimerEvent: {}
+[51.147766] (-) TimerEvent: {}
+[51.249115] (-) TimerEvent: {}
+[51.352069] (-) TimerEvent: {}
+[51.456124] (-) TimerEvent: {}
+[51.569417] (-) TimerEvent: {}
+[51.684788] (-) TimerEvent: {}
+[51.800275] (-) TimerEvent: {}
+[51.911855] (-) TimerEvent: {}
+[52.028495] (-) TimerEvent: {}
+[52.139577] (-) TimerEvent: {}
+[52.255239] (-) TimerEvent: {}
+[52.368111] (-) TimerEvent: {}
+[52.468734] (-) TimerEvent: {}
+[52.569853] (-) TimerEvent: {}
+[52.672796] (-) TimerEvent: {}
+[52.775315] (-) TimerEvent: {}
+[52.877109] (-) TimerEvent: {}
+[52.979838] (-) TimerEvent: {}
+[53.097305] (-) TimerEvent: {}
+[53.210114] (-) TimerEvent: {}
+[53.333161] (-) TimerEvent: {}
+[53.439182] (-) TimerEvent: {}
+[53.556255] (-) TimerEvent: {}
+[53.659791] (-) TimerEvent: {}
+[53.760722] (-) TimerEvent: {}
+[53.863206] (-) TimerEvent: {}
+[53.967169] (-) TimerEvent: {}
+[54.069185] (-) TimerEvent: {}
+[54.170631] (-) TimerEvent: {}
+[54.276780] (-) TimerEvent: {}
+[54.377687] (-) TimerEvent: {}
+[54.482479] (-) TimerEvent: {}
+[54.595644] (-) TimerEvent: {}
+[54.700457] (-) TimerEvent: {}
+[54.801055] (-) TimerEvent: {}
+[54.901813] (-) TimerEvent: {}
+[55.003012] (-) TimerEvent: {}
+[55.109526] (-) TimerEvent: {}
+[55.210308] (-) TimerEvent: {}
+[55.318122] (-) TimerEvent: {}
+[55.448186] (-) TimerEvent: {}
+[55.554207] (-) TimerEvent: {}
+[55.654822] (-) TimerEvent: {}
+[55.762251] (-) TimerEvent: {}
+[55.863127] (-) TimerEvent: {}
+[55.963686] (-) TimerEvent: {}
+[56.072683] (-) TimerEvent: {}
+[56.173710] (-) TimerEvent: {}
+[56.275692] (-) TimerEvent: {}
+[56.377286] (-) TimerEvent: {}
+[56.479747] (-) TimerEvent: {}
+[56.586146] (-) TimerEvent: {}
+[56.689915] (-) TimerEvent: {}
+[56.790790] (-) TimerEvent: {}
+[56.892497] (-) TimerEvent: {}
+[56.993465] (-) TimerEvent: {}
+[57.096699] (-) TimerEvent: {}
+[57.199838] (-) TimerEvent: {}
+[57.308190] (-) TimerEvent: {}
+[57.410882] (-) TimerEvent: {}
+[57.511914] (-) TimerEvent: {}
+[57.613176] (-) TimerEvent: {}
+[57.717161] (-) TimerEvent: {}
+[57.821139] (-) TimerEvent: {}
+[57.921867] (-) TimerEvent: {}
+[58.029489] (-) TimerEvent: {}
+[58.132154] (-) TimerEvent: {}
+[58.233727] (-) TimerEvent: {}
+[58.341804] (-) TimerEvent: {}
+[58.458312] (-) TimerEvent: {}
+[58.564136] (-) TimerEvent: {}
+[58.664750] (-) TimerEvent: {}
+[58.767220] (-) TimerEvent: {}
+[58.867864] (-) TimerEvent: {}
+[58.969827] (-) TimerEvent: {}
+[59.070590] (-) TimerEvent: {}
+[59.172121] (-) TimerEvent: {}
+[59.273102] (-) TimerEvent: {}
+[59.378581] (-) TimerEvent: {}
+[59.480131] (-) TimerEvent: {}
+[59.582558] (-) TimerEvent: {}
+[59.683718] (-) TimerEvent: {}
+[59.788754] (-) TimerEvent: {}
+[59.889884] (-) TimerEvent: {}
+[59.992203] (-) TimerEvent: {}
+[60.094964] (-) TimerEvent: {}
+[60.197185] (-) TimerEvent: {}
+[60.299944] (-) TimerEvent: {}
+[60.402608] (-) TimerEvent: {}
+[60.506076] (-) TimerEvent: {}
+[60.609016] (-) TimerEvent: {}
+[60.711024] (-) TimerEvent: {}
+[60.814298] (-) TimerEvent: {}
+[60.915980] (-) TimerEvent: {}
+[61.019246] (-) TimerEvent: {}
+[61.125195] (-) TimerEvent: {}
+[61.226141] (-) TimerEvent: {}
+[61.328514] (-) TimerEvent: {}
+[61.430906] (-) TimerEvent: {}
+[61.533805] (-) TimerEvent: {}
+[61.637337] (-) TimerEvent: {}
+[61.738822] (-) TimerEvent: {}
+[61.842157] (-) TimerEvent: {}
+[61.946527] (-) TimerEvent: {}
+[62.053141] (-) TimerEvent: {}
+[62.162094] (-) TimerEvent: {}
+[62.273405] (-) TimerEvent: {}
+[62.374177] (-) TimerEvent: {}
+[62.474867] (-) TimerEvent: {}
+[62.579257] (-) TimerEvent: {}
+[62.679861] (-) TimerEvent: {}
+[62.800441] (-) TimerEvent: {}
+[62.903951] (-) TimerEvent: {}
+[63.005656] (-) TimerEvent: {}
+[63.109933] (-) TimerEvent: {}
+[63.214318] (-) TimerEvent: {}
+[63.319120] (-) TimerEvent: {}
+[63.419792] (-) TimerEvent: {}
+[63.520706] (-) TimerEvent: {}
+[63.622587] (-) TimerEvent: {}
+[63.734595] (-) TimerEvent: {}
+[63.837187] (-) TimerEvent: {}
+[63.938817] (-) TimerEvent: {}
+[64.046706] (-) TimerEvent: {}
+[64.150995] (-) TimerEvent: {}
+[64.251984] (-) TimerEvent: {}
+[64.353927] (-) TimerEvent: {}
+[64.456891] (-) TimerEvent: {}
+[64.583680] (-) TimerEvent: {}
+[64.688158] (-) TimerEvent: {}
+[64.792471] (-) TimerEvent: {}
+[64.913197] (-) TimerEvent: {}
+[65.026158] (-) TimerEvent: {}
+[65.143072] (-) TimerEvent: {}
+[65.245767] (-) TimerEvent: {}
+[65.346792] (-) TimerEvent: {}
+[65.454328] (-) TimerEvent: {}
+[65.557118] (-) TimerEvent: {}
+[65.672165] (-) TimerEvent: {}
+[65.773141] (-) TimerEvent: {}
+[65.874610] (-) TimerEvent: {}
+[65.975989] (-) TimerEvent: {}
+[66.084123] (-) TimerEvent: {}
+[66.197152] (-) TimerEvent: {}
+[66.297860] (-) TimerEvent: {}
+[66.398798] (-) TimerEvent: {}
+[66.501662] (-) TimerEvent: {}
+[66.602696] (-) TimerEvent: {}
+[66.704888] (-) TimerEvent: {}
+[66.805626] (-) TimerEvent: {}
+[66.909740] (-) TimerEvent: {}
+[67.010678] (-) TimerEvent: {}
+[67.121676] (-) TimerEvent: {}
+[67.226190] (-) TimerEvent: {}
+[67.326900] (-) TimerEvent: {}
+[67.428570] (-) TimerEvent: {}
+[67.530769] (-) TimerEvent: {}
+[67.632814] (-) TimerEvent: {}
+[67.735163] (-) TimerEvent: {}
+[67.843498] (-) TimerEvent: {}
+[67.947215] (-) TimerEvent: {}
+[68.057043] (-) TimerEvent: {}
+[68.159779] (-) TimerEvent: {}
+[68.263145] (-) TimerEvent: {}
+[68.366595] (-) TimerEvent: {}
+[68.471120] (-) TimerEvent: {}
+[68.573086] (-) TimerEvent: {}
+[68.674569] (-) TimerEvent: {}
+[68.776246] (-) TimerEvent: {}
+[68.883636] (-) TimerEvent: {}
+[68.985035] (-) TimerEvent: {}
+[69.089118] (-) TimerEvent: {}
+[69.195131] (-) TimerEvent: {}
+[69.296644] (-) TimerEvent: {}
+[69.400500] (-) TimerEvent: {}
+[69.501641] (-) TimerEvent: {}
+[69.605209] (-) TimerEvent: {}
+[69.706210] (-) TimerEvent: {}
+[69.808786] (-) TimerEvent: {}
+[69.911004] (-) TimerEvent: {}
+[70.013232] (-) TimerEvent: {}
+[70.118839] (-) TimerEvent: {}
+[70.219870] (-) TimerEvent: {}
+[70.321168] (-) TimerEvent: {}
+[70.422898] (-) TimerEvent: {}
+[70.526316] (-) TimerEvent: {}
+[70.630200] (-) TimerEvent: {}
+[70.732583] (-) TimerEvent: {}
+[70.837021] (-) TimerEvent: {}
+[70.959542] (-) TimerEvent: {}
+[71.062132] (-) TimerEvent: {}
+[71.164318] (-) TimerEvent: {}
+[71.270024] (-) TimerEvent: {}
+[71.378659] (-) TimerEvent: {}
+[71.482167] (-) TimerEvent: {}
+[71.589445] (-) TimerEvent: {}
+[71.696154] (-) TimerEvent: {}
+[71.796652] (-) TimerEvent: {}
+[71.899677] (-) TimerEvent: {}
+[72.003526] (-) TimerEvent: {}
+[72.107371] (-) TimerEvent: {}
+[72.210345] (-) TimerEvent: {}
+[72.314363] (-) TimerEvent: {}
+[72.421091] (-) TimerEvent: {}
+[72.522918] (-) TimerEvent: {}
+[72.627011] (-) TimerEvent: {}
+[72.728080] (-) TimerEvent: {}
+[72.831146] (-) TimerEvent: {}
+[72.932538] (-) TimerEvent: {}
+[73.044217] (-) TimerEvent: {}
+[73.148827] (-) TimerEvent: {}
+[73.252585] (-) TimerEvent: {}
+[73.353706] (-) TimerEvent: {}
+[73.454552] (-) TimerEvent: {}
+[73.557190] (-) TimerEvent: {}
+[73.659867] (-) TimerEvent: {}
+[73.761089] (-) TimerEvent: {}
+[73.868665] (-) TimerEvent: {}
+[73.969810] (-) TimerEvent: {}
+[74.073434] (-) TimerEvent: {}
+[74.174341] (-) TimerEvent: {}
+[74.275869] (-) TimerEvent: {}
+[74.379132] (-) TimerEvent: {}
+[74.479745] (-) TimerEvent: {}
+[74.581538] (-) TimerEvent: {}
+[74.683180] (-) TimerEvent: {}
+[74.786281] (-) TimerEvent: {}
+[74.887252] (-) TimerEvent: {}
+[74.989680] (-) TimerEvent: {}
+[75.094570] (-) TimerEvent: {}
+[75.195653] (-) TimerEvent: {}
+[75.296859] (-) TimerEvent: {}
+[75.399358] (-) TimerEvent: {}
+[75.501476] (-) TimerEvent: {}
+[75.605143] (-) TimerEvent: {}
+[75.706875] (-) TimerEvent: {}
+[75.808678] (-) TimerEvent: {}
+[75.911006] (-) TimerEvent: {}
+[76.012727] (-) TimerEvent: {}
+[76.115379] (-) TimerEvent: {}
+[76.218151] (-) TimerEvent: {}
+[76.320249] (-) TimerEvent: {}
+[76.428564] (-) TimerEvent: {}
+[76.530135] (-) TimerEvent: {}
+[76.632607] (-) TimerEvent: {}
+[76.735315] (-) TimerEvent: {}
+[76.837154] (-) TimerEvent: {}
+[76.938881] (-) TimerEvent: {}
+[77.045350] (-) TimerEvent: {}
+[77.146738] (-) TimerEvent: {}
+[77.247987] (-) TimerEvent: {}
+[77.351090] (-) TimerEvent: {}
+[77.452730] (-) TimerEvent: {}
+[77.554592] (-) TimerEvent: {}
+[77.655183] (-) TimerEvent: {}
+[77.757080] (-) TimerEvent: {}
+[77.858441] (-) TimerEvent: {}
+[77.959781] (-) TimerEvent: {}
+[78.061255] (-) TimerEvent: {}
+[78.163402] (-) TimerEvent: {}
+[78.265947] (-) TimerEvent: {}
+[78.366904] (-) TimerEvent: {}
+[78.469165] (-) TimerEvent: {}
+[78.570561] (-) TimerEvent: {}
+[78.673856] (-) TimerEvent: {}
+[78.775521] (-) TimerEvent: {}
+[78.876888] (-) TimerEvent: {}
+[78.979024] (-) TimerEvent: {}
+[79.080084] (-) TimerEvent: {}
+[79.182105] (-) TimerEvent: {}
+[79.283460] (-) TimerEvent: {}
+[79.387679] (-) TimerEvent: {}
+[79.489196] (-) TimerEvent: {}
+[79.590996] (-) TimerEvent: {}
+[79.692411] (-) TimerEvent: {}
+[79.793660] (-) TimerEvent: {}
+[79.899272] (-) TimerEvent: {}
+[80.001221] (-) TimerEvent: {}
+[80.104879] (-) TimerEvent: {}
+[80.207986] (-) TimerEvent: {}
+[80.309202] (-) TimerEvent: {}
+[80.411960] (-) TimerEvent: {}
+[80.512795] (-) TimerEvent: {}
+[80.613738] (-) TimerEvent: {}
+[80.716483] (-) TimerEvent: {}
+[80.817158] (-) TimerEvent: {}
+[80.918354] (-) TimerEvent: {}
+[81.021371] (-) TimerEvent: {}
+[81.123515] (-) TimerEvent: {}
+[81.226076] (-) TimerEvent: {}
+[81.330534] (-) TimerEvent: {}
+[81.431505] (-) TimerEvent: {}
+[81.532888] (-) TimerEvent: {}
+[81.635144] (-) TimerEvent: {}
+[81.737328] (-) TimerEvent: {}
+[81.840588] (-) TimerEvent: {}
+[81.944346] (-) TimerEvent: {}
+[82.046332] (-) TimerEvent: {}
+[82.148059] (-) TimerEvent: {}
+[82.262137] (-) TimerEvent: {}
+[82.364631] (-) TimerEvent: {}
+[82.466198] (-) TimerEvent: {}
+[82.567565] (-) TimerEvent: {}
+[82.669943] (-) TimerEvent: {}
+[82.772959] (-) TimerEvent: {}
+[82.875237] (-) TimerEvent: {}
+[82.980287] (-) TimerEvent: {}
+[83.081743] (-) TimerEvent: {}
+[83.183099] (-) TimerEvent: {}
+[83.285252] (-) TimerEvent: {}
+[83.387308] (-) TimerEvent: {}
+[83.490171] (-) TimerEvent: {}
+[83.591372] (-) TimerEvent: {}
+[83.692134] (-) TimerEvent: {}
+[83.750211] (status_display) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable sys_status_display\x1b[0m\n'}
+[83.793542] (-) TimerEvent: {}
+[83.895429] (-) TimerEvent: {}
+[83.996290] (-) TimerEvent: {}
+[84.098211] (-) TimerEvent: {}
+[84.200195] (-) TimerEvent: {}
+[84.302716] (-) TimerEvent: {}
+[84.404469] (-) TimerEvent: {}
+[84.505787] (-) TimerEvent: {}
+[84.608561] (-) TimerEvent: {}
+[84.711552] (-) TimerEvent: {}
+[84.819046] (-) TimerEvent: {}
+[84.920132] (-) TimerEvent: {}
+[85.022544] (-) TimerEvent: {}
+[85.124158] (-) TimerEvent: {}
+[85.227311] (-) TimerEvent: {}
+[85.331123] (-) TimerEvent: {}
+[85.435168] (-) TimerEvent: {}
+[85.536224] (-) TimerEvent: {}
+[85.637081] (-) TimerEvent: {}
+[85.744194] (-) TimerEvent: {}
+[85.846145] (-) TimerEvent: {}
+[85.947125] (-) TimerEvent: {}
+[86.049991] (-) TimerEvent: {}
+[86.150948] (-) TimerEvent: {}
+[86.254229] (-) TimerEvent: {}
+[86.355060] (-) TimerEvent: {}
+[86.455906] (-) TimerEvent: {}
+[86.563196] (-) TimerEvent: {}
+[86.663856] (-) TimerEvent: {}
+[86.764541] (-) TimerEvent: {}
+[86.877245] (-) TimerEvent: {}
+[86.978048] (-) TimerEvent: {}
+[87.080956] (-) TimerEvent: {}
+[87.181802] (-) TimerEvent: {}
+[87.282943] (-) TimerEvent: {}
+[87.385503] (-) TimerEvent: {}
+[87.498125] (-) TimerEvent: {}
+[87.602993] (-) TimerEvent: {}
+[87.703992] (-) TimerEvent: {}
+[87.804913] (-) TimerEvent: {}
+[87.908475] (-) TimerEvent: {}
+[88.011158] (-) TimerEvent: {}
+[88.114123] (-) TimerEvent: {}
+[88.214858] (-) TimerEvent: {}
+[88.319454] (-) TimerEvent: {}
+[88.422301] (-) TimerEvent: {}
+[88.528128] (-) TimerEvent: {}
+[88.628715] (-) TimerEvent: {}
+[88.730764] (-) TimerEvent: {}
+[88.831613] (-) TimerEvent: {}
+[88.933504] (-) TimerEvent: {}
+[89.036101] (-) TimerEvent: {}
+[89.139786] (-) TimerEvent: {}
+[89.243293] (-) TimerEvent: {}
+[89.347274] (-) TimerEvent: {}
+[89.450781] (-) TimerEvent: {}
+[89.553656] (-) TimerEvent: {}
+[89.654716] (-) TimerEvent: {}
+[89.755703] (-) TimerEvent: {}
+[89.859398] (-) TimerEvent: {}
+[89.961223] (-) TimerEvent: {}
+[90.064153] (-) TimerEvent: {}
+[90.164865] (-) TimerEvent: {}
+[90.265714] (-) TimerEvent: {}
+[90.367357] (-) TimerEvent: {}
+[90.470696] (-) TimerEvent: {}
+[90.573185] (-) TimerEvent: {}
+[90.677474] (-) TimerEvent: {}
+[90.778421] (-) TimerEvent: {}
+[90.882756] (-) TimerEvent: {}
+[90.984798] (-) TimerEvent: {}
+[91.086466] (-) TimerEvent: {}
+[91.189186] (-) TimerEvent: {}
+[91.290109] (-) TimerEvent: {}
+[91.407686] (-) TimerEvent: {}
+[91.508939] (-) TimerEvent: {}
+[91.610652] (-) TimerEvent: {}
+[91.713231] (-) TimerEvent: {}
+[91.815643] (-) TimerEvent: {}
+[91.917078] (-) TimerEvent: {}
+[92.018777] (-) TimerEvent: {}
+[92.124220] (-) TimerEvent: {}
+[92.225184] (-) TimerEvent: {}
+[92.353867] (-) TimerEvent: {}
+[92.469527] (-) TimerEvent: {}
+[92.570239] (-) TimerEvent: {}
+[92.671033] (-) TimerEvent: {}
+[92.773166] (-) TimerEvent: {}
+[92.873895] (-) TimerEvent: {}
+[92.936290] (status_display) StdoutLine: {'line': b'[100%] Built target sys_status_display\n'}
+[92.974126] (-) TimerEvent: {}
+[93.070279] (status_display) CommandEnded: {'returncode': 0}
+[93.076625] (-) TimerEvent: {}
+[93.083315] (status_display) JobProgress: {'identifier': 'status_display', 'progress': 'install'}
+[93.096754] (status_display) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display'], 'cwd': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'funanlu'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/funanlu/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib:/user/lib/x86_64-linux-gnu:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/funanlu'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('OLDPWD', '/home/funanlu/home/lufunan/learn_ros'), ('TERM_PROGRAM_VERSION', '1.133.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/257/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/257/usr/share/code/code'), ('MANAGERPID', '921'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1081'), ('BUNDLED_DEBUGPY_PATH', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3215'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'funanlu'), ('JOURNAL_STREAM', '8:10334'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'funanlu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/1052,unix/funanlu-VirtualBox:/tmp/.ICE-unix/1052'), ('GTK_EXE_PREFIX', '/snap/code/257/usr'), ('INVOCATION_ID', '32e01e667ed4480391936402c7d0a914'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/257/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-b0db010f9c607b3c.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/funanlu/.config/Code/User/workspaceStorage/bf859d0c2b6a65255966901ebf735c25/ms-python.python/pythonrc.py'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/funanlu/snap/code/257/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0JRNU3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e7c56a1a5.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/funanlu/snap/code/257/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'bc4aad463ecb89a34d945c5f5178eb86'), ('XDG_DATA_DIRS', '/home/funanlu/snap/code/257/.local/share:/home/funanlu/snap/code/257:/snap/code/257/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/opt/ros/humble')]), 'shell': False}
+[93.178431] (status_display) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[93.179170] (-) TimerEvent: {}
+[93.182166] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/lib/status_display/hello_qt\n'}
+[93.232304] (status_display) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/lib/status_display/sys_status_display\n'}
+[93.280435] (-) TimerEvent: {}
+[93.281845] (status_display) StdoutLine: {'line': b'-- Set runtime path of "/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/lib/status_display/sys_status_display" to ""\n'}
+[93.283794] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display\n'}
+[93.284347] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display\n'}
+[93.310220] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.sh\n'}
+[93.313114] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.dsv\n'}
+[93.313972] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/environment/path.sh\n'}
+[93.314532] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/environment/path.dsv\n'}
+[93.317286] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/local_setup.bash\n'}
+[93.318181] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/local_setup.sh\n'}
+[93.318727] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/local_setup.zsh\n'}
+[93.324161] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/local_setup.dsv\n'}
+[93.324811] (status_display) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/package.dsv\n'}
+[93.326487] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/ament_index/resource_index/packages/status_display\n'}
+[93.327094] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig.cmake\n'}
+[93.327462] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake\n'}
+[93.327864] (status_display) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/package.xml\n'}
+[93.339063] (status_display) CommandEnded: {'returncode': 0}
+[93.381704] (-) TimerEvent: {}
+[93.487937] (-) TimerEvent: {}
+[93.549870] (status_display) JobEnded: {'identifier': 'status_display', 'rc': 0}
+[93.554205] (-) EventReactorShutdown: {}

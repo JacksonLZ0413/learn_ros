@@ -1,0 +1,7 @@
+[01m[K/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/src/status_display/src/sys_status_display.cpp:1:10:[m[K [01;31m[Kfatal error: [m[KQApplication: 没有那个文件或目录
+    1 | #include [01;31m[K<QApplication>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/sys_status_display.dir/build.make:76：CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/sys_status_display.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

@@ -1,0 +1,413 @@
+[0.000000] (-) TimerEvent: {}
+[0.002564] (status_interfaces) JobQueued: {'identifier': 'status_interfaces', 'dependencies': OrderedDict()}
+[0.002769] (status_publisher) JobQueued: {'identifier': 'status_publisher', 'dependencies': OrderedDict([('status_interfaces', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces')])}
+[0.002857] (status_interfaces) JobStarted: {'identifier': 'status_interfaces'}
+[0.075792] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'cmake'}
+[0.079639] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'build'}
+[0.083740] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces', '--', '-j3', '-l3'], 'cwd': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'funanlu'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/funanlu/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/funanlu'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.133.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/257/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/257/usr/share/code/code'), ('MANAGERPID', '887'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1055'), ('BUNDLED_DEBUGPY_PATH', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3818'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'funanlu'), ('JOURNAL_STREAM', '8:9433'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'funanlu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/998,unix/funanlu-VirtualBox:/tmp/.ICE-unix/998'), ('GTK_EXE_PREFIX', '/snap/code/257/usr'), ('INVOCATION_ID', 'a4e0f86d37464524869c583bf447faf9'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/257/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f3478198e64fd726.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/funanlu/.config/Code/User/workspaceStorage/bf859d0c2b6a65255966901ebf735c25/ms-python.python/pythonrc.py'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/funanlu/snap/code/257/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TYFIT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e7c56a1a5.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/funanlu/snap/code/257/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'bc4aad463ecb89a34d945c5f5178eb86'), ('XDG_DATA_DIRS', '/home/funanlu/snap/code/257/.local/share:/home/funanlu/snap/code/257:/snap/code/257/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble')]), 'shell': False}
+[0.101161] (-) TimerEvent: {}
+[0.203120] (-) TimerEvent: {}
+[0.306983] (-) TimerEvent: {}
+[0.356744] (status_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.407795] (-) TimerEvent: {}
+[0.509393] (-) TimerEvent: {}
+[0.610136] (-) TimerEvent: {}
+[0.711011] (-) TimerEvent: {}
+[0.812547] (-) TimerEvent: {}
+[0.914218] (-) TimerEvent: {}
+[1.017757] (-) TimerEvent: {}
+[1.118289] (-) TimerEvent: {}
+[1.230126] (-) TimerEvent: {}
+[1.348180] (-) TimerEvent: {}
+[1.451558] (-) TimerEvent: {}
+[1.496782] (status_interfaces) StdoutLine: {'line': b'-- Found builtin_interfaces: 1.2.3 (/opt/ros/humble/share/builtin_interfaces/cmake)\n'}
+[1.551916] (-) TimerEvent: {}
+[1.654245] (-) TimerEvent: {}
+[1.755578] (-) TimerEvent: {}
+[1.858208] (-) TimerEvent: {}
+[1.914288] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.942863] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.967828] (-) TimerEvent: {}
+[2.045650] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.081805] (-) TimerEvent: {}
+[2.182585] (-) TimerEvent: {}
+[2.218772] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.282736] (-) TimerEvent: {}
+[2.383795] (-) TimerEvent: {}
+[2.389970] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.484024] (-) TimerEvent: {}
+[2.577007] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[2.584720] (-) TimerEvent: {}
+[2.689068] (-) TimerEvent: {}
+[2.790206] (-) TimerEvent: {}
+[2.891220] (-) TimerEvent: {}
+[2.994569] (-) TimerEvent: {}
+[3.095909] (-) TimerEvent: {}
+[3.196480] (-) TimerEvent: {}
+[3.302755] (-) TimerEvent: {}
+[3.403532] (-) TimerEvent: {}
+[3.504736] (-) TimerEvent: {}
+[3.605369] (-) TimerEvent: {}
+[3.707719] (-) TimerEvent: {}
+[3.809736] (-) TimerEvent: {}
+[3.911327] (-) TimerEvent: {}
+[4.012540] (-) TimerEvent: {}
+[4.114291] (-) TimerEvent: {}
+[4.215053] (-) TimerEvent: {}
+[4.279096] (status_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[4.315304] (-) TimerEvent: {}
+[4.416871] (-) TimerEvent: {}
+[4.518651] (-) TimerEvent: {}
+[4.619542] (-) TimerEvent: {}
+[4.720461] (-) TimerEvent: {}
+[4.821738] (-) TimerEvent: {}
+[4.927153] (-) TimerEvent: {}
+[5.028723] (-) TimerEvent: {}
+[5.130827] (-) TimerEvent: {}
+[5.231492] (-) TimerEvent: {}
+[5.332423] (-) TimerEvent: {}
+[5.436022] (-) TimerEvent: {}
+[5.538006] (-) TimerEvent: {}
+[5.638743] (-) TimerEvent: {}
+[5.740369] (-) TimerEvent: {}
+[5.843487] (-) TimerEvent: {}
+[5.945354] (-) TimerEvent: {}
+[6.046693] (-) TimerEvent: {}
+[6.147837] (-) TimerEvent: {}
+[6.227066] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.248130] (-) TimerEvent: {}
+[6.350177] (-) TimerEvent: {}
+[6.452082] (-) TimerEvent: {}
+[6.552839] (-) TimerEvent: {}
+[6.655115] (-) TimerEvent: {}
+[6.755752] (-) TimerEvent: {}
+[6.856438] (-) TimerEvent: {}
+[6.959423] (-) TimerEvent: {}
+[6.972886] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.060374] (-) TimerEvent: {}
+[7.124218] (status_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[7.160561] (-) TimerEvent: {}
+[7.262770] (-) TimerEvent: {}
+[7.285199] (status_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[7.287388] (status_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[7.287816] (status_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[7.363027] (-) TimerEvent: {}
+[7.465116] (-) TimerEvent: {}
+[7.567749] (-) TimerEvent: {}
+[7.669377] (-) TimerEvent: {}
+[7.771460] (-) TimerEvent: {}
+[7.830879] (status_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[7.873935] (-) TimerEvent: {}
+[7.974702] (-) TimerEvent: {}
+[8.014116] (status_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[8.026749] (status_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[8.074273] (status_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[8.074815] (-) TimerEvent: {}
+[8.178331] (-) TimerEvent: {}
+[8.279332] (-) TimerEvent: {}
+[8.382801] (-) TimerEvent: {}
+[8.484481] (-) TimerEvent: {}
+[8.553147] (status_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[8.584961] (-) TimerEvent: {}
+[8.685878] (status_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces\n'}
+[8.686434] (-) TimerEvent: {}
+[8.789757] (-) TimerEvent: {}
+[8.906780] (-) TimerEvent: {}
+[8.939155] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_generator_c\x1b[0m\n'}
+[9.007091] (-) TimerEvent: {}
+[9.088067] (status_interfaces) StdoutLine: {'line': b'[  3%] Built target status_interfaces__cpp\n'}
+[9.088565] (status_interfaces) StdoutLine: {'line': b'[  6%] Built target status_interfaces__rs\n'}
+[9.109801] (status_interfaces) StdoutLine: {'line': b'[ 15%] Built target status_interfaces__rosidl_generator_c\n'}
+[9.110256] (-) TimerEvent: {}
+[9.210786] (-) TimerEvent: {}
+[9.255950] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[9.294794] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[9.311022] (-) TimerEvent: {}
+[9.417552] (-) TimerEvent: {}
+[9.420011] (status_interfaces) StdoutLine: {'line': b'[ 25%] Built target status_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[9.446098] (status_interfaces) StdoutLine: {'line': b'[ 34%] Built target status_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[9.468914] (status_interfaces) StdoutLine: {'line': b'[ 34%] Built target ament_cmake_python_copy_status_interfaces\n'}
+[9.519631] (-) TimerEvent: {}
+[9.575838] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_cpp\x1b[0m\n'}
+[9.598773] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[9.623742] (-) TimerEvent: {}
+[9.674025] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[9.727783] (-) TimerEvent: {}
+[9.728212] (status_interfaces) StdoutLine: {'line': b'[ 43%] Built target status_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[9.747800] (status_interfaces) StdoutLine: {'line': b'[ 53%] Built target status_interfaces__rosidl_typesupport_cpp\n'}
+[9.828210] (-) TimerEvent: {}
+[9.848942] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_c\x1b[0m\n'}
+[9.901825] (status_interfaces) StdoutLine: {'line': b'[ 62%] Built target status_interfaces__rosidl_typesupport_introspection_c\n'}
+[9.930869] (-) TimerEvent: {}
+[9.979824] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target status_interfaces__rosidl_typesupport_c\n'}
+[10.038831] (-) TimerEvent: {}
+[10.146511] (-) TimerEvent: {}
+[10.178825] (status_interfaces) StdoutLine: {'line': b'[ 71%] Built target status_interfaces\n'}
+[10.247858] (-) TimerEvent: {}
+[10.350248] (-) TimerEvent: {}
+[10.377847] (status_interfaces) StdoutLine: {'line': b'[ 75%] Built target status_interfaces__py\n'}
+[10.451472] (-) TimerEvent: {}
+[10.460145] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_generator_py\x1b[0m\n'}
+[10.554207] (-) TimerEvent: {}
+[10.591794] (status_interfaces) StdoutLine: {'line': b'[ 81%] Built target status_interfaces__rosidl_generator_py\n'}
+[10.654948] (-) TimerEvent: {}
+[10.697880] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[10.756040] (-) TimerEvent: {}
+[10.760825] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[10.856664] (-) TimerEvent: {}
+[10.916670] (status_interfaces) StdoutLine: {'line': b'[ 87%] Built target status_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[10.959744] (-) TimerEvent: {}
+[10.968017] (status_interfaces) StdoutLine: {'line': b'[ 93%] Built target status_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[10.995950] (status_interfaces) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target status_interfaces__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[11.060736] (-) TimerEvent: {}
+[11.111872] (status_interfaces) StdoutLine: {'line': b'[100%] Built target status_interfaces__rosidl_typesupport_c__pyext\n'}
+[11.162854] (-) TimerEvent: {}
+[11.263649] (-) TimerEvent: {}
+[11.367245] (-) TimerEvent: {}
+[11.469358] (-) TimerEvent: {}
+[11.577744] (-) TimerEvent: {}
+[11.678409] (-) TimerEvent: {}
+[11.779021] (-) TimerEvent: {}
+[11.879629] (-) TimerEvent: {}
+[11.981385] (-) TimerEvent: {}
+[11.997839] (status_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[11.999319] (status_interfaces) StdoutLine: {'line': b'writing status_interfaces.egg-info/PKG-INFO\n'}
+[12.000341] (status_interfaces) StdoutLine: {'line': b'writing dependency_links to status_interfaces.egg-info/dependency_links.txt\n'}
+[12.002018] (status_interfaces) StdoutLine: {'line': b'writing top-level names to status_interfaces.egg-info/top_level.txt\n'}
+[12.017720] (status_interfaces) StdoutLine: {'line': b"reading manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[12.021794] (status_interfaces) StdoutLine: {'line': b"writing manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[12.081728] (-) TimerEvent: {}
+[12.142376] (status_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_status_interfaces_egg\n'}
+[12.181902] (-) TimerEvent: {}
+[12.213453] (status_interfaces) CommandEnded: {'returncode': 0}
+[12.218886] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'install'}
+[12.265867] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces'], 'cwd': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'funanlu'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIO_MODULE_DIR', '/home/funanlu/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/funanlu'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.133.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/257/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/257/usr/share/code/code'), ('MANAGERPID', '887'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '1055'), ('BUNDLED_DEBUGPY_PATH', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3818'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'funanlu'), ('JOURNAL_STREAM', '8:9433'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'funanlu'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/998,unix/funanlu-VirtualBox:/tmp/.ICE-unix/998'), ('GTK_EXE_PREFIX', '/snap/code/257/usr'), ('INVOCATION_ID', 'a4e0f86d37464524869c583bf447faf9'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/257/usr/lib/locale'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f3478198e64fd726.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/funanlu/.config/Code/User/workspaceStorage/bf859d0c2b6a65255966901ebf735c25/ms-python.python/pythonrc.py'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/funanlu/snap/code/257/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TYFIT3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3e7c56a1a5.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/funanlu/snap/code/257/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'bc4aad463ecb89a34d945c5f5178eb86'), ('XDG_DATA_DIRS', '/home/funanlu/snap/code/257/.local/share:/home/funanlu/snap/code/257:/snap/code/257/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble')]), 'shell': False}
+[12.282450] (-) TimerEvent: {}
+[12.300972] (status_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.303157] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces\n'}
+[12.319097] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[12.319516] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[12.319785] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h\n'}
+[12.320055] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[12.320687] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h\n'}
+[12.321007] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h\n'}
+[12.321337] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c\n'}
+[12.321694] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h\n'}
+[12.322089] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.322395] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.sh\n'}
+[12.322754] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/library_path.dsv\n'}
+[12.323066] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so\n'}
+[12.323345] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[12.326780] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[12.327400] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[12.329952] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h\n'}
+[12.330379] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.335825] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[12.336200] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[12.336496] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[12.340145] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.346029] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[12.346396] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp\n'}
+[12.346817] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp\n'}
+[12.348984] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp\n'}
+[12.365909] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp\n'}
+[12.366267] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp\n'}
+[12.366536] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[12.366961] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[12.367297] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[12.367566] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.367956] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps\n'}
+[12.368267] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.368713] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.368983] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[12.369293] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[12.369565] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.369916] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[12.370407] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h\n'}
+[12.371128] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c\n'}
+[12.371433] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[12.373807] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so\n'}
+[12.374289] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[12.374702] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[12.375038] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[12.375373] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp\n'}
+[12.379863] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.380234] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[12.382773] (-) TimerEvent: {}
+[12.383127] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so\n'}
+[12.383511] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh\n'}
+[12.383961] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv\n'}
+[12.384295] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info\n'}
+[12.384671] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[12.385003] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[12.385289] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[12.387236] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[12.387851] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces\n'}
+[12.388160] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.388510] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so\n'}
+[12.390274] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.391207] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.392009] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[12.393050] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.393549] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py\n'}
+[12.393992] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg\n'}
+[12.394266] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c\n'}
+[12.394499] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py\n'}
+[12.396809] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py\n'}
+[12.397526] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.483144] (-) TimerEvent: {}
+[12.568709] (status_interfaces) StdoutLine: {'line': b"Listing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...\n"}
+[12.569232] (status_interfaces) StdoutLine: {'line': b"Compiling '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py'...\n"}
+[12.569689] (status_interfaces) StdoutLine: {'line': b"Listing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...\n"}
+[12.583639] (-) TimerEvent: {}
+[12.617766] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.619885] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.620847] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.623156] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so\n'}
+[12.624434] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/rust_packages/status_interfaces\n'}
+[12.626276] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust\n'}
+[12.626766] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/Cargo.toml\n'}
+[12.627142] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src\n'}
+[12.627433] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/lib.rs\n'}
+[12.629216] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg\n'}
+[12.629652] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg/rmw.rs\n'}
+[12.630045] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/src/msg.rs\n'}
+[12.632374] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/rust/build.rs\n'}
+[12.632877] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl\n'}
+[12.633183] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg\n'}
+[12.634896] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces\n'}
+[12.637800] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces\n'}
+[12.638183] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh\n'}
+[12.638542] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv\n'}
+[12.639084] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.sh\n'}
+[12.639414] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/environment/path.dsv\n'}
+[12.641767] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.bash\n'}
+[12.643820] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.sh\n'}
+[12.644231] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.zsh\n'}
+[12.647226] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/local_setup.dsv\n'}
+[12.647676] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.dsv\n'}
+[12.647985] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces\n'}
+[12.651716] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake\n'}
+[12.652168] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[12.655969] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[12.656416] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[12.656937] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake\n'}
+[12.657337] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[12.662948] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[12.663404] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[12.663743] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[12.664018] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[12.664307] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[12.669717] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[12.670223] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[12.670552] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[12.670972] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[12.671251] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake\n'}
+[12.690871] (-) TimerEvent: {}
+[12.706224] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[12.706569] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[12.706751] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[12.707615] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[12.707810] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[12.708116] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[12.708301] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[12.708573] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[12.708762] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[12.709102] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake\n'}
+[12.709296] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake\n'}
+[12.709596] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/share/status_interfaces/package.xml\n'}
+[12.710064] (status_interfaces) CommandEnded: {'returncode': 0}
+[12.822737] (-) TimerEvent: {}
+[12.925882] (-) TimerEvent: {}
+[12.975259] (status_interfaces) JobEnded: {'identifier': 'status_interfaces', 'rc': 0}
+[12.978260] (status_publisher) JobStarted: {'identifier': 'status_publisher'}
+[13.026997] (-) TimerEvent: {}
+[13.129039] (-) TimerEvent: {}
+[13.230122] (-) TimerEvent: {}
+[13.334728] (-) TimerEvent: {}
+[13.437699] (-) TimerEvent: {}
+[13.541103] (-) TimerEvent: {}
+[13.641643] (-) TimerEvent: {}
+[13.748684] (-) TimerEvent: {}
+[13.851806] (-) TimerEvent: {}
+[13.954101] (-) TimerEvent: {}
+[14.054750] (-) TimerEvent: {}
+[14.157362] (-) TimerEvent: {}
+[14.258334] (-) TimerEvent: {}
+[14.359777] (-) TimerEvent: {}
+[14.461791] (-) TimerEvent: {}
+[14.563913] (-) TimerEvent: {}
+[14.667024] (-) TimerEvent: {}
+[14.772165] (-) TimerEvent: {}
+[14.873574] (-) TimerEvent: {}
+[14.977423] (-) TimerEvent: {}
+[15.079771] (-) TimerEvent: {}
+[15.181737] (-) TimerEvent: {}
+[15.282573] (-) TimerEvent: {}
+[15.384176] (-) TimerEvent: {}
+[15.485286] (-) TimerEvent: {}
+[15.586682] (-) TimerEvent: {}
+[15.688368] (-) TimerEvent: {}
+[15.789930] (-) TimerEvent: {}
+[15.891686] (-) TimerEvent: {}
+[15.994457] (-) TimerEvent: {}
+[16.098130] (-) TimerEvent: {}
+[16.201506] (-) TimerEvent: {}
+[16.305340] (-) TimerEvent: {}
+[16.409340] (-) TimerEvent: {}
+[16.511184] (-) TimerEvent: {}
+[16.613746] (-) TimerEvent: {}
+[16.721801] (-) TimerEvent: {}
+[16.826759] (-) TimerEvent: {}
+[16.927342] (-) TimerEvent: {}
+[17.029378] (-) TimerEvent: {}
+[17.130430] (-) TimerEvent: {}
+[17.233298] (-) TimerEvent: {}
+[17.287486] (status_publisher) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/status_publisher', 'build', '--build-base', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build', 'install', '--record', '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log', '--install-scripts', '$base/lib/status_publisher', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/src/status_publisher', 'env': {'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:zh', 'USER': 'funanlu', 'FONTCONFIG_PATH': '/etc/fonts', 'GIO_MODULE_DIR': '/home/funanlu/snap/code/common/.cache/gio-modules', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'GTK_EXE_PREFIX_VSCODE_SNAP_ORIG': '', 'GDK_BACKEND_VSCODE_SNAP_ORIG': '', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/funanlu', 'CHROME_DESKTOP': 'code.desktop', 'LOCPATH_VSCODE_SNAP_ORIG': '', 'TERM_PROGRAM_VERSION': '1.133.0', 'DESKTOP_SESSION': 'ubuntu', 'GTK_PATH': '/snap/code/257/usr/lib/x86_64-linux-gnu/gtk-3.0', 'XDG_DATA_HOME_VSCODE_SNAP_ORIG': '', 'GTK_IM_MODULE_FILE': '/home/funanlu/snap/code/common/.cache/immodules/immodules.cache', 'GIO_LAUNCHED_DESKTOP_FILE': '/var/lib/snapd/desktop/applications/code_code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG': '', 'VSCODE_GIT_ASKPASS_MAIN': '/snap/code/257/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/snap/code/257/usr/share/code/code', 'MANAGERPID': '887', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '1055', 'BUNDLED_DEBUGPY_PATH': '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '3818', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'funanlu', 'JOURNAL_STREAM': '8:9433', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_SESSION_CLASS': 'user', 'XDG_DATA_DIRS_VSCODE_SNAP_ORIG': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'USERNAME': 'funanlu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/funanlu/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/funanlu-VirtualBox:@/tmp/.ICE-unix/998,unix/funanlu-VirtualBox:/tmp/.ICE-unix/998', 'GTK_EXE_PREFIX': '/snap/code/257/usr', 'INVOCATION_ID': 'a4e0f86d37464524869c583bf447faf9', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LOCPATH': '/snap/code/257/usr/lib/locale', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/funanlu/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-f3478198e64fd726.txt', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/funanlu/.config/Code/User/workspaceStorage/bf859d0c2b6a65255966901ebf735c25/ms-python.python/pythonrc.py', 'GIO_MODULE_DIR_VSCODE_SNAP_ORIG': '', 'XDG_DATA_HOME': '/home/funanlu/snap/code/257/.local/share', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.TYFIT3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-3e7c56a1a5.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'GSETTINGS_SCHEMA_DIR': '/home/funanlu/snap/code/257/.local/share/glib-2.0/schemas', 'AMENT_PREFIX_PATH': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GTK_PATH_VSCODE_SNAP_ORIG': '', 'FONTCONFIG_FILE': '/etc/fonts/fonts.conf', 'GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG': '', 'GJS_DEBUG_OUTPUT': 'stderr', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': 'bc4aad463ecb89a34d945c5f5178eb86', 'XDG_DATA_DIRS': '/home/funanlu/snap/code/257/.local/share:/home/funanlu/snap/code/257:/snap/code/257/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces'}, 'shell': False}
+[17.336068] (-) TimerEvent: {}
+[17.437364] (-) TimerEvent: {}
+[17.538119] (-) TimerEvent: {}
+[17.639742] (-) TimerEvent: {}
+[17.749441] (-) TimerEvent: {}
+[17.850196] (-) TimerEvent: {}
+[17.954718] (-) TimerEvent: {}
+[18.061779] (-) TimerEvent: {}
+[18.164800] (-) TimerEvent: {}
+[18.266625] (-) TimerEvent: {}
+[18.367290] (-) TimerEvent: {}
+[18.469796] (-) TimerEvent: {}
+[18.571707] (-) TimerEvent: {}
+[18.675748] (-) TimerEvent: {}
+[18.778178] (-) TimerEvent: {}
+[18.881167] (-) TimerEvent: {}
+[18.983150] (-) TimerEvent: {}
+[19.045099] (status_publisher) StdoutLine: {'line': b'running egg_info\n'}
+[19.052911] (status_publisher) StdoutLine: {'line': b'writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO\n'}
+[19.053394] (status_publisher) StdoutLine: {'line': b'writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt\n'}
+[19.053647] (status_publisher) StdoutLine: {'line': b'writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt\n'}
+[19.053854] (status_publisher) StdoutLine: {'line': b'writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt\n'}
+[19.056344] (status_publisher) StdoutLine: {'line': b'writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt\n'}
+[19.086651] (status_publisher) StdoutLine: {'line': b"reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'\n"}
+[19.087129] (-) TimerEvent: {}
+[19.092894] (status_publisher) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[19.097936] (status_publisher) StdoutLine: {'line': b"writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'\n"}
+[19.098382] (status_publisher) StdoutLine: {'line': b'running build\n'}
+[19.098832] (status_publisher) StdoutLine: {'line': b'running build_py\n'}
+[19.099202] (status_publisher) StdoutLine: {'line': b'copying status_publisher/sys_status_pub.py -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib/status_publisher\n'}
+[19.100201] (status_publisher) StdoutLine: {'line': b'running install\n'}
+[19.106356] (status_publisher) StdoutLine: {'line': b'running install_lib\n'}
+[19.106870] (status_publisher) StdoutLine: {'line': b'copying /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib/status_publisher/sys_status_pub.py -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher\n'}
+[19.108901] (status_publisher) StdoutLine: {'line': b'byte-compiling /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py to sys_status_pub.cpython-310.pyc\n'}
+[19.111999] (status_publisher) StdoutLine: {'line': b'running install_data\n'}
+[19.112917] (status_publisher) StdoutLine: {'line': b'running install_egg_info\n'}
+[19.120808] (status_publisher) StdoutLine: {'line': b"removing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[19.122298] (status_publisher) StdoutLine: {'line': b'Copying ../../build/status_publisher/status_publisher.egg-info to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info\n'}
+[19.128773] (status_publisher) StdoutLine: {'line': b'running install_scripts\n'}
+[19.189814] (-) TimerEvent: {}
+[19.246031] (status_publisher) StdoutLine: {'line': b'Installing sys_status_pub.py script to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/status_publisher\n'}
+[19.246564] (status_publisher) StdoutLine: {'line': b"writing list of installed files to '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log'\n"}
+[19.297746] (-) TimerEvent: {}
+[19.400787] (-) TimerEvent: {}
+[19.409927] (status_publisher) CommandEnded: {'returncode': 0}
+[19.481089] (status_publisher) JobEnded: {'identifier': 'status_publisher', 'rc': 0}
+[19.488492] (-) EventReactorShutdown: {}

@@ -1,0 +1,10 @@
+[0.145s] Invoking command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display -- -j3 -l3
+[0.369s] [31mCMake Error at CMakeLists.txt:16:
+[0.372s]   Parse error.  Expected a command name, got unquoted argument with text
+[0.372s]   "//target_link_libraries".
+[0.373s] 
+[0.406s] [0m
+[0.407s] -- Configuring incomplete, errors occurred!
+[0.407s] See also "/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display/CMakeFiles/CMakeOutput.log".
+[0.407s] gmake: *** [Makefile:267：cmake_check_build_system] 错误 1
+[1.902s] Invoked command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display' returned '2': CMAKE_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display -- -j3 -l3

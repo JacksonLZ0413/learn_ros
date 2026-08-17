@@ -1,0 +1,25 @@
+[4.007s] Invoking command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/src/status_publisher': PYTHONPATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build install --record /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log --install-scripts $base/lib/status_publisher --single-version-externally-managed install_data
+[5.590s] running egg_info
+[5.592s] writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO
+[5.593s] writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[5.595s] writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt
+[5.595s] writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt
+[5.596s] writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt
+[5.620s] reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[5.621s] adding license file 'LICENSE'
+[5.626s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[5.626s] running build
+[5.627s] running build_py
+[5.628s] copying status_publisher/sys_status_pub.py -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib/status_publisher
+[5.628s] running install
+[5.630s] running install_lib
+[5.634s] copying /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib/status_publisher/sys_status_pub.py -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[5.636s] byte-compiling /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py to sys_status_pub.cpython-310.pyc
+[5.639s] running install_data
+[5.639s] running install_egg_info
+[5.647s] removing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info' (and everything under it)
+[5.648s] Copying ../../build/status_publisher/status_publisher.egg-info to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[5.656s] running install_scripts
+[5.794s] Installing sys_status_pub.py script to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/status_publisher
+[5.794s] writing list of installed files to '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log'
+[5.931s] Invoked command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/src/status_publisher' returned '0': PYTHONPATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build install --record /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log --install-scripts $base/lib/status_publisher --single-version-externally-managed install_data

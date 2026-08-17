@@ -1,0 +1,28 @@
+[0.176s] Invoking command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display -- -j3 -l3
+[0.776s] [35m[1mConsolidate compiler generated dependencies of target sys_status_display[0m
+[0.990s] [ 50%] Built target hello_qt
+[1.068s] [ 75%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[74.806s] [100%] [32m[1mLinking CXX executable sys_status_display[0m
+[81.402s] [100%] Built target sys_status_display
+[81.526s] Invoked command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display -- -j3 -l3
+[81.563s] Invoking command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display': CMAKE_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display
+[81.629s] -- Install configuration: ""
+[81.635s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/lib/status_display/hello_qt
+[81.655s] -- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/lib/status_display/sys_status_display
+[81.672s] -- Set runtime path of "/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/lib/status_display/sys_status_display" to ""
+[81.673s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+[81.674s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+[81.676s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.sh
+[81.677s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+[81.678s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/environment/path.sh
+[81.678s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/environment/path.dsv
+[81.679s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/local_setup.bash
+[81.679s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/local_setup.sh
+[81.680s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/local_setup.zsh
+[81.681s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/local_setup.dsv
+[81.681s] -- Installing: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/package.dsv
+[81.683s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/ament_index/resource_index/packages/status_display
+[81.685s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+[81.685s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+[81.686s] -- Up-to-date: /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display/share/status_display/package.xml
+[81.701s] Invoked command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_display

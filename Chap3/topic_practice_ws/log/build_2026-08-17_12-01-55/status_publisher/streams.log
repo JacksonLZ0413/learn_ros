@@ -1,0 +1,21 @@
+[5.689s] Invoking command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/src/status_publisher': CMAKE_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_display PYTHONPATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build install --record /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log --install-scripts $base/lib/status_publisher --single-version-externally-managed install_data
+[7.388s] running egg_info
+[7.391s] writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO
+[7.393s] writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[7.402s] writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt
+[7.402s] writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt
+[7.402s] writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt
+[7.415s] reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[7.415s] adding license file 'LICENSE'
+[7.421s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[7.421s] running build
+[7.421s] running build_py
+[7.422s] running install
+[7.422s] running install_lib
+[7.440s] running install_data
+[7.441s] running install_egg_info
+[7.448s] removing '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info' (and everything under it)
+[7.451s] Copying ../../build/status_publisher/status_publisher.egg-info to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[7.455s] running install_scripts
+[7.556s] Installing sys_status_pub.py script to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/status_publisher
+[7.558s] writing list of installed files to '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log'

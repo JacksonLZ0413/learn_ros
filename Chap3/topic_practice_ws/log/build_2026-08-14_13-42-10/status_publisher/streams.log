@@ -1,0 +1,38 @@
+[4.818s] Invoking command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/src/status_publisher': AMENT_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces LD_LIBRARY_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build install --record /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log --install-scripts $base/lib/status_publisher --single-version-externally-managed install_data
+[6.471s] running egg_info
+[6.475s] creating ../../build/status_publisher/status_publisher.egg-info
+[6.477s] writing ../../build/status_publisher/status_publisher.egg-info/PKG-INFO
+[6.480s] writing dependency_links to ../../build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[6.480s] writing entry points to ../../build/status_publisher/status_publisher.egg-info/entry_points.txt
+[6.481s] writing requirements to ../../build/status_publisher/status_publisher.egg-info/requires.txt
+[6.481s] writing top-level names to ../../build/status_publisher/status_publisher.egg-info/top_level.txt
+[6.484s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[6.517s] reading manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[6.517s] adding license file 'LICENSE'
+[6.518s] writing manifest file '../../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[6.518s] running build
+[6.521s] running build_py
+[6.521s] creating /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build
+[6.522s] creating /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib
+[6.522s] creating /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib/status_publisher
+[6.525s] copying status_publisher/__init__.py -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib/status_publisher
+[6.525s] copying status_publisher/sys_status_pub.py -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib/status_publisher
+[6.526s] running install
+[6.526s] running install_lib
+[6.527s] creating /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[6.578s] copying /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib/status_publisher/__init__.py -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[6.579s] copying /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build/lib/status_publisher/sys_status_pub.py -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher
+[6.580s] byte-compiling /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher/__init__.py to __init__.cpython-310.pyc
+[6.580s] byte-compiling /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py to sys_status_pub.cpython-310.pyc
+[6.581s] running install_data
+[6.581s] creating /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/share/ament_index
+[6.581s] creating /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/share/ament_index/resource_index
+[6.582s] creating /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/share/ament_index/resource_index/packages
+[6.583s] copying resource/status_publisher -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/share/ament_index/resource_index/packages
+[6.584s] copying package.xml -> /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/share/status_publisher
+[6.593s] running install_egg_info
+[6.593s] Copying ../../build/status_publisher/status_publisher.egg-info to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[6.593s] running install_scripts
+[6.714s] Installing sy_status_pub.py script to /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/status_publisher
+[6.714s] writing list of installed files to '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log'
+[6.882s] Invoked command in '/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/src/status_publisher' returned '0': AMENT_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces LD_LIBRARY_PATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages:/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/status_publisher build --build-base /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/build install --record /home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/build/status_publisher/install.log --install-scripts $base/lib/status_publisher --single-version-externally-managed install_data

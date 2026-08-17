@@ -1,0 +1,5 @@
+  File "/home/funanlu/home/lufunan/learn_ros/Chap3/topic_practice_ws/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py", line 25
+    msg.memory_percent = memory_info.
+                                     ^
+SyntaxError: invalid syntax
+

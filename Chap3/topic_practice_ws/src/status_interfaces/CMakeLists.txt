@@ -10,6 +10,7 @@ find_package(ament_cmake REQUIRED)
 find_package(builtin_interfaces REQUIRED)
 find_package(rosidl_default_generators REQUIRED)
 
+# cmake函数，将msg等消息接口定义文件转换成库或者头文件类
 rosidl_generate_interfaces ( ${PROJECT_NAME}
   "msg/SystemStatus.msg"
   DEPENDENCIES builtin_interfaces
