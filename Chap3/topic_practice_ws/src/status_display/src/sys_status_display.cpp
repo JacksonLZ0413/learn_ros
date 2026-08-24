@@ -19,7 +19,7 @@ public:
         label_ = new QLabel();
         subscriber_ = this->create_subscription<SystemStatus>(
             "sys_status", 10,
-            [this](const SystemStatus::SharedPtr msg) -> void {
+            [&](const SystemStatus::SharedPtr msg) -> void {
                 RCLCPP_INFO(this->get_logger(), "2. 收到系统状态数据, 主机名: %s",msg->host_name.c_str());
                 label_->setText(get_qstr_from_msg(msg));
             });
@@ -49,7 +49,7 @@ int main(int argc, char **argv)
     rclcpp::init(argc,argv);
     QApplication app(argc, argv);
     auto node = std::make_shared<SysStatusDisplay>();
-    std::thread spin_thread([&]()->void
+    std::thread spin_thread([&]()
     {
         rclcpp::spin(node);
     });

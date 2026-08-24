@@ -29,6 +29,8 @@ class SystemStatusPub(Node):
         msg.net_recv = net_io_counters.bytes_recv /1024/1024
 
         self.get_logger().info(f'发布：{str(msg)}')
+        self.status_publisher.publish(msg)
+
 
 def main():
     rclpy.init()
