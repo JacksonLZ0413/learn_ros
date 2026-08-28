@@ -16,6 +16,7 @@ class FaceDetectClient(Node):
         self.get_logger().info("人脸检测客户端已开启")
         self.client = self.create_client(FaceDetector,'face_detect')
         self.image = cv2.imread(self.default_image_path)
+        cv2.imshow('0',self.image)
 
     def send_reqquest(self):
         #1判断服务端是否在线
@@ -28,7 +29,7 @@ class FaceDetectClient(Node):
         future = self.client.call_async(request)  #现在的future并不包含相应结果，要等待服务端处理完成才会把结果方回到future中
         rclpy.spin_until_future_complete(self,future)    # 边接受结果，边查看future是否完成
         response = future.result()  #获取相应
-        self.get_logger().info("接收到相应，共有{response.number}个人脸，耗时{resopnse.use_time}s")
+        self.get_logger().info(f"接收到相应，共有{response.number}个人脸，耗时{response.use_time}s")
         self.show_response(response)
 
     def show_response(self,response):
@@ -38,13 +39,13 @@ class FaceDetectClient(Node):
             bottom = response.bottom[i]
             left = response.left[i]
             cv2.rectangle(self.image,(left,top),(right,bottom),(255,0,0),4)
-            cv2.imshow('Face_Detect_Result',self.image)
-            cv2.waitKey(0)
+        cv2.imshow(f'Face_Detect_Result{i}',self.image)
+        cv2.waitKey(0)
 
 
 def main():
     rclpy.init()
     node = FaceDetectClient()
     node.send_reqquest()
-    rclpy(node)
+    rclpy.spin(node)
     rclpy.shutdown()

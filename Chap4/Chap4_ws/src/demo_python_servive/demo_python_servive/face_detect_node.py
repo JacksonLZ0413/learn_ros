@@ -12,7 +12,7 @@ class FaceDetectNode(Node):
     def __init__(self):
         super().__init__('face_detect_node')
         self.service_ = self.create_service(FaceDetector,'face_detect',self.detect_callback)
-        self.bridg = CvBridge()
+        self.bridge = CvBridge()
         self.number_of_times_to_upsample = 1
         self.model = 'hog'
         self.default_path = os.path.join(get_package_share_directory('demo_python_servive'),'resource/default.jpg')
