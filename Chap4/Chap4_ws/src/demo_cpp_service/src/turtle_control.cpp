@@ -2,15 +2,15 @@
 #include "rclcpp/rclcpp.hpp"
 #include "geometry_msgs/msg/twist.hpp"
 #include "turtlesim/msg/pose.hpp"
-#include "chap4_interfaces/srv/Partrol.hpp"
+#include "chap4_interfaces/srv/patrol.hpp"
 
-using Partrol = chap4_interfaces::srv::Partrol;
+using Patrol = chap4_interfaces::srv::Patrol;
 using namespace std::chrono_literals;
 
 class TurtleControl:public rclcpp::Node
 {
 private:
-    rclcpp::Service<Partrol>::SharedPtr partrol_service_;
+    rclcpp::Service<Patrol>::SharedPtr partrol_service_;
     rclcpp::Publisher<geometry_msgs::msg::Twist>::SharedPtr publisher_;    
     rclcpp::Subscription<turtlesim::msg::Pose>::SharedPtr subscriber_; //订阅者智能指针
     double target_x_;
@@ -22,20 +22,20 @@ public:
         explicit TurtleControl(const std::string& node_name) :Node(node_name)
         {
             publisher_ = this->create_publisher<geometry_msgs::msg::Twist>("/turtle1/cmd_vel",10);
-            subscriber_ = this->create_subscription<turtlesim::msg::Pose>("/turtle1/pose",10,std::bind(&
-            partrol_service_ = this->create_service<Partrol>("partrol",[&](const Partrol::Request::SharedPtr request , Partrol::Response::SharedPtr response)->void{
+            subscriber_ = this->create_subscription<turtlesim::msg::Pose>("/turtle1/pose",10,std::bind(&TurtleControl::on_pose_received_,this,std::placeholders::_1));
+            partrol_service_ = this->create_service<Patrol>("partrol",[&](const Patrol::Request::SharedPtr request , Patrol::Response::SharedPtr response)->void{
                 if(
-                    (request -> target_x > 0 && request -> target_x < 12.0f)&&
+                    (request->target_x > 0 && request -> target_x < 12.0f)&&
                     (request->target_y > 0 && request -> target_y < 12.0f)
                 )
                 {
                     this -> target_x_ = request -> target_x;
                     this -> target_y_ = request -> target_y;
+                    response->result = Patrol::Response::SUCCESS;
                 }else{
-                    response.result = Partrol::Response::FAIL;
+                    response->result = Patrol::Response::FAIL;
                 }
             });
-            TurtleControl::on_pose_received_,this,std::placeholders::_1));
         }
         void on_pose_received_(const turtlesim::msg::Pose::SharedPtr pose) //参数：受到数据的共享指针
         {
